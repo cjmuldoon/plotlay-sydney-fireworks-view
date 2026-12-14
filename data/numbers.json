@@ -1,0 +1,203 @@
+{
+ "arch": {
+  "lat": -33.8522582529079,
+  "lng": 151.21069283633747,
+  "z": 134,
+  "ground": 0
+ },
+ "cell_m": 5,
+ "radius_km": 10,
+ "buildings": {
+  "osm": 97769,
+  "osm_estimated": 72768,
+  "microsoft_added": 128362,
+  "microsoft_with_height": 78179
+ },
+ "area": {
+  "cell_m": 5,
+  "cells": 12566400,
+  "in_sight": 1986161,
+  "share": 0.1581,
+  "km2_in_sight": 49.65,
+  "ground": {
+   "cells": 7523828,
+   "in_sight": 699662,
+   "share": 0.093,
+   "km2_in_sight": 17.49
+  },
+  "roofs": {
+   "cells": 1959423,
+   "in_sight": 554995,
+   "share": 0.2832,
+   "km2_in_sight": 13.87
+  },
+  "water": {
+   "cells": 3083149,
+   "in_sight": 731504,
+   "share": 0.2373,
+   "km2_in_sight": 18.29
+  }
+ },
+ "residents": {
+  "blocks": 13473,
+  "persons": 1050999,
+  "in_sight": 285102,
+  "share_pct": 27.1,
+  "persons_words": "1,051,000",
+  "in_sight_words": "285,000"
+ },
+ "rings": [
+  {
+   "km": 2,
+   "persons": 33093,
+   "in_sight": 18711,
+   "share_pct": 56.5
+  },
+  {
+   "km": 5,
+   "persons": 336476,
+   "in_sight": 108154,
+   "share_pct": 32.1
+  },
+  {
+   "km": 10,
+   "persons": 1050999,
+   "in_sight": 285102,
+   "share_pct": 27.1
+  }
+ ],
+ "top_sa2": [
+  {
+   "sa2": "Five Dock - Abbotsford",
+   "persons": 21006,
+   "in_sight": 14133,
+   "share_pct": 67
+  },
+  {
+   "sa2": "Drummoyne - Rodd Point",
+   "persons": 18345,
+   "in_sight": 13021,
+   "share_pct": 71
+  },
+  {
+   "sa2": "Concord - Mortlake - Cabarita",
+   "persons": 16864,
+   "in_sight": 12856,
+   "share_pct": 76
+  },
+  {
+   "sa2": "Neutral Bay - Kirribilli",
+   "persons": 17217,
+   "in_sight": 12005,
+   "share_pct": 70
+  },
+  {
+   "sa2": "Mosman - South",
+   "persons": 14552,
+   "in_sight": 10119,
+   "share_pct": 70
+  },
+  {
+   "sa2": "Balmain",
+   "persons": 15544,
+   "in_sight": 9742,
+   "share_pct": 63
+  },
+  {
+   "sa2": "Haberfield - Summer Hill",
+   "persons": 13516,
+   "in_sight": 8874,
+   "share_pct": 66
+  },
+  {
+   "sa2": "Potts Point - Woolloomooloo",
+   "persons": 18215,
+   "in_sight": 7970,
+   "share_pct": 44
+  },
+  {
+   "sa2": "Rose Bay - Vaucluse - Watsons Bay",
+   "persons": 11885,
+   "in_sight": 7651,
+   "share_pct": 64
+  },
+  {
+   "sa2": "Greenwich - Riverview",
+   "persons": 12966,
+   "in_sight": 7442,
+   "share_pct": 57
+  }
+ ],
+ "top_parks": [
+  {
+   "name": "Royal Botanic Garden",
+   "kind": "garden",
+   "in_sight_m2": 231300,
+   "share": 0.85,
+   "dist_km": 1.38
+  },
+  {
+   "name": "Balls Head Reserve",
+   "kind": "park",
+   "in_sight_m2": 68300,
+   "share": 0.59,
+   "dist_km": 1.63
+  },
+  {
+   "name": "Domain Yurong Precinct",
+   "kind": "park",
+   "in_sight_m2": 59725,
+   "share": 0.627,
+   "dist_km": 1.65
+  },
+  {
+   "name": "The Domain",
+   "kind": "park",
+   "in_sight_m2": 51125,
+   "share": 0.786,
+   "dist_km": 1.75
+  },
+  {
+   "name": "Rozelle Parklands",
+   "kind": "park",
+   "in_sight_m2": 45200,
+   "share": 0.493,
+   "dist_km": 4.06
+  },
+  {
+   "name": "Clarkes Point Reserve",
+   "kind": "park",
+   "in_sight_m2": 37375,
+   "share": 0.853,
+   "dist_km": 3.65
+  },
+  {
+   "name": "Bicentennial Park",
+   "kind": "park",
+   "in_sight_m2": 36550,
+   "share": 0.848,
+   "dist_km": 3.88
+  },
+  {
+   "name": "Barangaroo Reserve",
+   "kind": "park",
+   "in_sight_m2": 35375,
+   "share": 0.564,
+   "dist_km": 1.08
+  },
+  {
+   "name": "Berry Island Reserve",
+   "kind": "park",
+   "in_sight_m2": 33450,
+   "share": 0.747,
+   "dist_km": 2.47
+  },
+  {
+   "name": "Birchgrove Park",
+   "kind": "park",
+   "in_sight_m2": 31800,
+   "share": 0.662,
+   "dist_km": 2.71
+  }
+ ]
+}

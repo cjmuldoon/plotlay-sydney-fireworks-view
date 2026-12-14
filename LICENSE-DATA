@@ -1,0 +1,5 @@
+Creative Commons Attribution 4.0 International. https://creativecommons.org/licenses/by/4.0/legalcode
+
+Except the places in sight and the parks (data/geometry/in_sight.geojson, best_spots.geojson and
+data/tables/parks_in_sight.csv), which are derived from OpenStreetMap and Microsoft Global ML Building Footprints and
+licensed under the Open Database License 1.0: https://opendatacommons.org/licenses/odbl/1-0/. See NOTICE.

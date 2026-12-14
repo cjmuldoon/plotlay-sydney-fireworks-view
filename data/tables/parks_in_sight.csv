@@ -1,0 +1,1441 @@
+name,kind,open_ground_m2,in_sight_m2,share_in_sight,dist_km,lat,lng
+"North Head Private Nature Reserve",nature_reserve,490125,243575,0.497,9.34,-33.810064,151.298043
+"Royal Botanic Garden",garden,272175,231300,0.85,1.38,-33.863612,151.216886
+"Burragula Lookout",nature_reserve,446775,218875,0.49,8.92,-33.820446,151.299185
+"Boronia Park",park,296275,155025,0.523,6.84,-33.825013,151.144348
+"Ashton Park",nature_reserve,490675,151325,0.308,3.28,-33.847565,151.245661
+"Field of Mars Reserve",nature_reserve,283850,150650,0.531,8.57,-33.812713,151.131192
+"Randwick Racecourse",recreation_ground,679225,138350,0.204,6.73,-33.910048,151.232865
+"Northern Lookout",nature_reserve,233775,134550,0.576,8.82,-33.817619,151.296485
+"Melwood Oval",recreation_ground,159250,119450,0.75,9.65,-33.765225,151.20907
+"Milk Beach",beach,168150,118025,0.702,5.21,-33.855487,151.266864
+"Nielsen Park",park,221800,104850,0.473,5.24,-33.849959,151.267278
+"Washaway Beach",beach,367825,102875,0.28,6.63,-33.812188,151.26386
+"Balls Head Reserve",park,115700,68300,0.59,1.63,-33.845511,151.195106
+"Cabarita Park",park,96450,67525,0.7,8.53,-33.84281,151.119263
+"Sydney Harbour National Park",nature_reserve,344250,64450,0.187,8.37,-33.812792,151.287806
+"Kellys Bush",park,72150,60925,0.844,4.22,-33.841791,151.166907
+"Domain Yurong Precinct",park,95225,59725,0.627,1.65,-33.86482,151.220272
+"Beaman Park",park,61250,56900,0.929,9.89,-33.916937,151.137198
+"Lady Bay Beach",beach,69475,56725,0.816,6.63,-33.837175,151.279982
+"Christison Park",park,62325,51625,0.828,6.91,-33.856364,151.285167
+"The Domain",park,65075,51125,0.786,1.75,-33.867795,151.214148
+"Rozelle Parklands",park,91625,45200,0.493,4.06,-33.870235,151.172539
+"Five Dock Park",park,85275,41450,0.486,7.14,-33.866234,151.135387
+"Gladesville Reserve",park,47300,40375,0.854,6.88,-33.840917,151.13763
+"St Lukes Park",park,129825,39050,0.301,9.31,-33.863512,151.110955
+"Clarkes Point Reserve",park,43825,37375,0.853,3.65,-33.842107,151.173136
+"Bicentennial Park",park,43100,36550,0.848,3.88,-33.872883,151.176765
+"Barangaroo Reserve",park,62725,35375,0.564,1.08,-33.858044,151.201352
+"Strickland House Estate",park,45750,33825,0.739,5.37,-33.855947,151.268528
+"Berry Island Reserve",park,44775,33450,0.747,2.47,-33.839171,151.189062
+"Seaforth Oval",recreation_ground,33400,33400,1,8.11,-33.782246,151.235891
+"Birchgrove Park",park,48025,31800,0.662,2.71,-33.849434,151.181631
+"Mort Bay Park",park,42200,30725,0.728,2.35,-33.853645,151.185333
+"North Ryde Common",park,86500,29925,0.346,9.87,-33.801434,151.123197
+"Edwards Park",park,31075,29750,0.957,9.62,-33.854473,151.106829
+"Australian Native Rockery",garden,28425,27925,0.982,1.01,-33.860045,151.216433
+"Victoria Park",grass,102975,27875,0.271,4.16,-33.887429,151.195
+"Horse Paddock",park,28550,25125,0.88,3.89,-33.841965,151.170552
+"Timbrell Park",park,24900,24900,1,6.84,-33.870812,151.140257
+"Blenheim Park",recreation_ground,49225,22850,0.464,4.52,-33.831948,151.168389
+"The Gap",park,37475,22625,0.604,6.99,-33.845821,151.285789
+"Carradah Park",park,22650,20850,0.921,1.65,-33.842428,151.197303
+"Bayview Park",park,20925,20675,0.988,8.3,-33.857667,151.121212
+"Harold Reid Reserve",nature_reserve,263575,19600,0.074,6.41,-33.794871,151.219194
+"Robertson Park",park,21550,19525,0.906,6.7,-33.844015,151.282429
+"Forsyth Park",park,43875,18600,0.424,3,-33.86586,151.238721
+"Dudley Page Reserve",park,22200,17425,0.785,6.75,-33.869473,151.28062
+"Ballast Point Park",park,17900,16750,0.936,1.99,-33.852511,151.189183
+"Manns Point Park",park,32175,16700,0.519,2.61,-33.842291,151.1851
+"Domain Crescent Precinct",park,39000,16300,0.418,1.95,-33.868926,151.217502
+"Breakfast Point Village Green",park,26950,15925,0.591,9.33,-33.844636,151.11024
+"Federal Park",park,43400,15675,0.361,4.07,-33.87516,151.176356
+"St Leonards Park",park,138725,15200,0.11,2.31,-33.831393,151.210674
+"Bradfield Park",park,32075,15125,0.472,0.38,-33.849104,151.212244
+"Tania Park",park,126775,15100,0.119,7.04,-33.808971,151.266338
+"Waverton Park",park,35675,15075,0.423,1.68,-33.840774,151.198917
+"Manly Dam Picnic Area",park,467325,14900,0.032,8.86,-33.781729,151.255648
+"Villa Maria Reserve",park,40650,14475,0.356,7.09,-33.83586,151.136643
+"Yeo Park",park,27975,14450,0.517,9.27,-33.90179,151.130014
+"Pirrama Park",park,23075,14000,0.607,2.17,-33.86432,151.192252
+"Riverview 4th Field",recreation_ground,13925,13850,0.995,5.99,-33.824265,151.155309
+"Gladstone Park",park,21650,13700,0.633,2.69,-33.858786,151.182727
+"Nield Park",park,14975,13600,0.908,6.29,-33.86366,151.144129
+"Forsyth Park Community Garden",garden,15125,13325,0.881,2.28,-33.832211,151.216154
+"Illoura Reserve",park,86200,13300,0.154,10.86,-33.922813,151.129322
+"Ashfield Park",park,63850,13075,0.205,7.96,-33.885762,151.134667
+"Pottery Green",park,24325,12550,0.516,5.48,-33.814772,151.172062
+"Blues Point Reserve",park,16400,12375,0.755,0.7,-33.849503,151.203848
+"Blair Park",park,20075,12350,0.615,9.2,-33.875843,151.11534
+"Queens Beach",beach,12150,12150,1,5.44,-33.859928,151.268756
+"Bird Sanctuary",park,541225,12025,0.022,5,-33.893936,151.231225
+"Berrys Bay Lookout",park,12825,12000,0.936,1.64,-33.843249,151.196628
+"Pat O'Connor Reserve",park,39725,11800,0.297,11.51,-33.919536,151.116001
+"Woodford Bay Reserve",park,23175,11750,0.507,4.37,-33.828071,151.1734
+"Reef Beach",beach,223650,11600,0.052,7.51,-33.809533,151.2737
+"Ararat Reserve",park,12150,11500,0.947,10.11,-33.762572,151.230251
+"Dawes Point Reserve",grass,35050,11250,0.321,0.37,-33.855305,151.208957
+"Cremorne Reserve",park,33900,11200,0.33,2,-33.846522,151.231167
+"Marsfield Park",park,64600,11150,0.173,13.31,-33.771185,151.104642
+"Shepherd Parade Reserve",park,30650,11150,0.364,11.81,-33.935914,151.131683
+"Cooper Park",park,167600,10975,0.065,5.52,-33.886704,151.253674
+"Silver Jubilee Park",park,19250,10825,0.562,12.3,-33.940043,151.129557
+"Eastern Terrace",grass,10275,10275,1,1.01,-33.860173,151.216142
+"Yarranabbe Park",park,10250,10250,1,2.94,-33.868922,151.235343
+"Riverview 2nd Field",recreation_ground,13900,10000,0.719,5.46,-33.82876,151.158904
+"St Josephs College Playing Fields",recreation_ground,67700,9700,0.143,7.59,-33.827334,151.134305
+"Watt Park",park,12800,9600,0.75,1.04,-33.843552,151.2065
+"Domain Tarpeian Precinct",park,19225,9250,0.481,0.83,-33.859152,151.214315
+"Observatory Hill Park",park,9350,9175,0.981,0.94,-33.859472,151.205267
+"Kurraba Point Reserve",park,12075,8425,0.698,1.41,-33.845183,151.223362
+"Central Park",park,14275,8275,0.58,4.77,-33.824208,151.171618
+"Burwood Park",park,33675,8175,0.243,10.22,-33.87272,151.10302
+"Goat Paddock",park,8500,8075,0.95,3.76,-33.840354,151.172626
+"Aquatic Park",park,17950,7650,0.426,4.32,-33.835216,151.168666
+"Brett Park",park,38000,7475,0.197,4.95,-33.857275,151.157495
+"Little Ashton Park",park,8375,7450,0.89,3.06,-33.841297,151.241029
+"Christie Park",park,42800,7150,0.167,12.39,-33.770792,151.119017
+"Rose Bay Beach",beach,7550,6900,0.914,5.69,-33.86873,151.268933
+"Birrung Park",park,16050,6825,0.425,2.59,-33.860634,151.184585
+"Yurulbin Park",park,6500,6500,1,2.34,-33.846812,151.186295
+"Clark Park",park,6500,6425,0.988,0.94,-33.843926,151.209082
+"James Watkinson Reserve",park,7725,6325,0.819,2.17,-33.865911,151.193896
+"Peace Park",park,55225,6275,0.114,8.61,-33.893757,151.132128
+"McKell Park",park,6450,6200,0.961,3.14,-33.866922,151.239758
+"Rodd Park",park,8950,6000,0.67,5.94,-33.865729,151.148605
+"Northbridge Park",park,19300,5600,0.29,4.46,-33.812797,151.219727
+"Caffyn Park",park,5500,5425,0.986,6.7,-33.872776,151.278817
+"Pelican Reserve",park,5450,5350,0.982,4.74,-33.850161,151.15959
+"Wendy Whiteley's Garden",garden,5425,5325,0.982,0.93,-33.844058,151.208708
+"Monash Park",park,18475,5225,0.283,8.41,-33.8232,151.126775
+"Aboriginal Bush Foods Garden",park,14400,5175,0.359,1.82,-33.84245,151.194874
+"Cintra Park Tennis and Sports Centre",recreation_ground,102425,5075,0.05,9.22,-33.865813,151.11244
+"Betts Park",park,15400,4950,0.321,6.36,-33.840605,151.143362
+"Trumper Park",park,59300,4950,0.083,3.93,-33.881286,151.235106
+"Turtle Mounds",park,563000,4875,0.009,5.72,-33.89709,151.241343
+"First Fleet Park",park,6775,4850,0.716,0.96,-33.860788,151.209173
+"Memory Park",park,4825,4675,0.969,3.42,-33.831096,151.237545
+"Samuel Park",park,5475,4650,0.849,6.28,-33.85777,151.278178
+"Lighthouse Reserve",park,12525,4600,0.367,6.95,-33.85269,151.285803
+"Tuckwell Park",park,21600,4475,0.207,10.82,-33.778697,151.133831
+"Pope Paul VI Reserve",park,4500,4425,0.983,3.55,-33.871583,151.180162
+"Giba Park",park,5575,4175,0.749,2.13,-33.864123,151.192628
+"Gough Reserve",park,6600,4125,0.625,9.38,-33.903019,151.12962
+"Pulpit Point Reserve",park,5650,4075,0.721,4.64,-33.844391,151.161397
+"St John's Church Grounds",park,10175,4000,0.393,8.37,-33.882082,151.127658
+"Shark Beach",beach,6600,4000,0.606,5.21,-33.850551,151.266928
+"Griffith Park",park,4525,3975,0.878,4.15,-33.832598,151.172549
+"Prince Edward Reserve",park,4425,3875,0.876,4.43,-33.840697,151.164871
+"Moore Park",park,92475,3775,0.041,4.31,-33.890535,151.218456
+"Seven Shillings Beach",beach,4275,3700,0.865,4.1,-33.871075,151.248812
+"Northern Apron Park",park,7750,3650,0.471,3.65,-33.846191,151.171981
+"Salton Reserve",park,4900,3650,0.745,4.46,-33.854595,151.162617
+"Ballaarat Park",park,3700,3600,0.973,1.81,-33.864027,151.197095
+"Signal Hill Reserve",park,18400,3575,0.194,7.06,-33.849976,151.286967
+"Sir David Martin Reserve",park,4625,3550,0.768,3.2,-33.872721,151.235008
+"Maundrell Park",park,5825,3475,0.597,6.8,-33.89591,151.159127
+"Waverley Park",park,106525,3375,0.032,6.4,-33.895091,151.25706
+"Adventure Park",park,7275,3300,0.454,11.03,-33.804853,151.105873
+"Captain Henry Waterhouse Reserve",park,3300,3300,1,0.47,-33.850044,151.214998
+"Werrell Reserve",park,7750,3125,0.403,7.63,-33.844009,151.128823
+"Art Barton Park",park,3175,3075,0.969,0.83,-33.844905,151.208907
+"Succulent Garden",garden,3050,3050,1,1.66,-33.865759,151.21843
+"Allambie Heights Oval",park,14950,3025,0.202,10.19,-33.76588,151.248156
+"Prince Edward Park",park,13975,3000,0.215,8.47,-33.852747,151.119177
+"Hartman Hill Reserve",park,11125,2850,0.256,6.36,-33.820224,151.153701
+"Parsley Bay Reserve",park,20525,2800,0.136,6.18,-33.850788,151.277409
+"The Hodgson Lookout",park,2775,2775,1,1.42,-33.845595,151.223841
+"Thornton Park",park,2850,2750,0.965,1.51,-33.856749,151.19533
+"Camp Cove Beach",beach,3775,2750,0.728,6.47,-33.83965,151.278927
+"Reg Coady Reserve",park,17075,2725,0.16,7.39,-33.873499,151.134967
+"Harding Memorial Playground",park,3950,2700,0.684,7.57,-33.83286,151.132217
+"Peppercorn Reserve",park,3075,2675,0.87,4.58,-33.852423,151.161228
+"Anderson Park",park,22250,2675,0.12,1.43,-33.839889,151.214895
+"St Georges Reserve",park,2575,2575,1,4.55,-33.85458,151.161604
+"Vanardi Green",park,6800,2525,0.371,2.94,-33.861423,151.180898
+"Explosives Reserve",nature_reserve,259800,2525,0.01,7.36,-33.787954,151.230495
+"Jan Cork’s Garden",park,2500,2500,1,0.96,-33.844116,151.207237
+"Curraghbeena Park",park,15375,2475,0.161,2.51,-33.841983,151.23491
+"Watsons Bay",beach,3025,2475,0.818,6.62,-33.844417,151.281619
+"Mutch Park",park,85950,2375,0.028,9.85,-33.940778,151.219328
+"Hughes Park",park,48775,2300,0.047,10.57,-33.908997,151.118973
+"Oriental Garden",garden,2225,2225,1,1.44,-33.864088,151.216985
+"Ewen Park",park,54600,2175,0.04,10.13,-33.915073,151.131222
+"Hickson Road Reserve",park,2150,2150,1,0.36,-33.855524,151.210299
+"Riverglade Reserve",park,39025,2125,0.054,6.71,-33.837605,151.140302
+"Clyne Reserve",park,2575,2125,0.825,0.96,-33.856791,151.20187
+"Heydon Park",park,4975,2075,0.417,6.91,-33.834846,151.13896
+"Gannam Park",park,42825,2050,0.048,9.9,-33.805432,151.119563
+"Regimental Park",recreation_ground,30375,2050,0.067,10.74,-33.766198,151.157534
+"Prior Avenue Reserve Park",park,2475,1900,0.768,2.11,-33.837732,151.225397
+"Starkey Reserve",park,2750,1850,0.673,8.3,-33.77799,151.221294
+"Sawmillers Reserve",park,15450,1825,0.118,1.09,-33.845812,151.201765
+"Bligh Park",park,5275,1825,0.346,8.21,-33.782877,151.241665
+"Roberts Reserve",park,2075,1800,0.867,6.67,-33.864211,151.140008
+"Francis Street Reserve",park,13400,1750,0.131,4.66,-33.841556,151.162018
+"Coronation Viewpoint",park,4150,1750,0.422,4.76,-33.817638,151.180212
+"Wyagdon Street Reserve",park,2875,1700,0.591,2.31,-33.831715,151.214937
+"Cadi Jam Ora - First Encounters Garden",garden,1700,1700,1,1.6,-33.865669,151.217103
+"Brigade Park",park,3650,1675,0.459,10.09,-33.809375,151.114512
+"Kingsford Smith Oval",park,18350,1650,0.09,4.71,-33.830683,151.166798
+"Herb Garden",garden,1800,1650,0.917,1.37,-33.864005,151.215418
+"Walker Street Road Reserve",park,1700,1625,0.956,0.98,-33.843697,151.207914
+"Parklands Sports Centre",recreation_ground,54625,1625,0.03,5.12,-33.897019,151.224035
+"Wire Mill Reserve",park,7450,1600,0.215,7.3,-33.849517,151.131907
+"Wakelin Reserve",park,2750,1600,0.582,1.89,-33.83854,151.198518
+"Stanton Lookout",park,1600,1600,1,0.45,-33.849102,151.213681
+"Wearns Reserve",park,1475,1475,1,4.74,-33.857452,151.159872
+"Bantry Bay Reserve",park,27500,1450,0.053,8.42,-33.780799,151.241483
+"Chiswick Gardens",park,2350,1450,0.617,4.62,-33.886065,151.239866
+"Pioneers Memorial Park",park,43850,1400,0.032,5.7,-33.878197,151.157561
+"Macquarie Place Park",park,1875,1400,0.747,1.22,-33.863216,151.21008
+"Hannan Reserve",park,1350,1350,1,3.74,-33.866414,151.173999
+"Dr Mary Booth Lookout",park,1350,1350,1,0.52,-33.850224,151.215728
+"Beare Park",park,8800,1350,0.153,2.65,-33.870279,151.22951
+"Harbour View Reserve",nature_reserve,1350,1350,1,7.03,-33.800559,151.25455
+"Gore Hill Park",park,38675,1325,0.034,3.69,-33.8234,151.190792
+"Linden Way Reserve",park,3575,1300,0.364,5.98,-33.800131,151.227241
+"Simmons Point Reserve",park,1475,1250,0.847,1.64,-33.854439,151.193186
+"Royal Hospital for Women Park",park,5325,1250,0.235,3.62,-33.882471,151.225398
+"Chambers Park",park,3475,1225,0.353,6.36,-33.847416,151.142223
+"Miklouho-Maclay Park",park,1225,1225,1,2.51,-33.849909,151.183735
+"Fig Tree Lane Reserve",dog_park,3375,1175,0.348,5.57,-33.888151,151.252816
+"Brownlee Reserve",park,1150,1150,1,2.18,-33.851522,151.187126
+"Wadanggari Park",park,4575,1150,0.251,3.47,-33.823993,151.194549
+"Northcliff Park",park,1150,1150,1,0.47,-33.848059,151.210668
+"Palace Rose Garden",garden,2075,1150,0.554,1.38,-33.864378,151.214036
+"Poppy Park Forestville",park,1125,1125,1,9.78,-33.764112,151.210587
+"Miss Gladys Carey Reserve",park,1125,1125,1,1.02,-33.843959,151.215387
+"Cortile Reserve",park,2575,1100,0.427,5.48,-33.803018,151.214875
+"Centenary Park",park,34025,1075,0.032,8.78,-33.876502,151.120323
+"Railway Parade Reserve",park,2600,1075,0.413,4.32,-33.872678,151.170943
+"Ross Street Reserve",park,1425,1075,0.754,4.33,-33.81784,151.232687
+"Rawson Park",park,32075,1050,0.033,4.1,-33.83504,151.249838
+"Junee Reserve",park,5450,1000,0.183,13.13,-33.932088,151.105927
+"Quarantine Reserve",park,26650,1000,0.038,8.15,-33.847913,151.122795
+"Bob Smith Reserve",park,4300,1000,0.233,5.65,-33.845157,151.150237
+"Southern Africa Garden",garden,1000,1000,1,1.53,-33.864373,151.218701
+"Warren Zines Reserve",park,1300,950,0.731,7.2,-33.880984,151.280416
+"Derby Street Reserve",park,925,925,1,6.8,-33.8491,151.284074
+"Yatama Park",park,15650,900,0.058,12.81,-33.926279,151.104383
+"Mary Carlson Park",park,900,900,1,2.94,-33.842065,151.181418
+"Jefferson Jackson Reserve",park,4475,900,0.201,2.63,-33.828626,151.213094
+"St Peter's Park",park,1050,900,0.857,1.26,-33.841476,151.206336
+"Lough Playing Fields",park,26925,900,0.033,4.97,-33.885314,151.247002
+"Plumb Reserve",park,3700,875,0.236,5.58,-33.888935,151.252001
+"Northbridge Oval",recreation_ground,12350,850,0.069,4.44,-33.812922,151.219809
+"Percival Park",park,1100,850,0.773,5.69,-33.869636,151.268521
+"Wyatt Avenue Reserve",park,1225,825,0.673,10.47,-33.884803,151.104537
+"Stimson Reserve",park,900,825,0.917,3.75,-33.864783,151.173048
+"Hampshire Park",park,850,825,0.971,3.82,-33.832266,151.244243
+"Claire Taylor Park",park,1325,800,0.604,11.75,-33.769333,151.13162
+"Adare Reserve",park,800,800,1,8.78,-33.773137,151.21234
+"Gibson's Beach",beach,2025,800,0.395,6.51,-33.846667,151.280744
+"Cameraygal Park",park,900,775,0.861,5.76,-33.812629,151.170475
+"College Street Playground",park,1625,775,0.477,2.69,-33.85517,151.181804
+"Hayes Street Beach",beach,925,775,0.838,1.43,-33.84162,151.219437
+"Tingara Beach",beach,800,775,0.969,5.35,-33.857408,151.26819
+"Munn Reserve",park,1600,750,0.469,1.02,-33.858122,151.20223
+"Blackburn Gardens",garden,4125,750,0.182,4.09,-33.872345,151.247754
+"Menzies Reserve",park,700,700,1,5.04,-33.845718,151.156853
+"Portview Reserve",park,775,700,0.903,3.56,-33.825402,151.189634
+"Bicentenary Garden",garden,700,700,1,1.57,-33.864516,151.219256
+"Whiting Beach",beach,2300,700,0.304,2.7,-33.844435,151.238272
+"Darling Point Reserve",park,700,700,1,3.09,-33.86703,151.239013
+"Viret Street Reserve",park,675,675,1,5.01,-33.83406,151.16116
+"Waterford Reserve",park,1575,675,0.429,9.11,-33.770149,151.211621
+"Merlin Street Reserve",park,1125,675,0.6,2.38,-33.831061,151.214595
+"Wangal Park",park,37475,650,0.017,9.29,-33.873663,151.113606
+"Gore Creek Reserve",park,72200,650,0.009,3.75,-33.829024,151.181322
+"Hermit Beach",beach,650,650,1,5.45,-33.858803,151.269113
+"Explorers Park",park,3325,625,0.188,7.7,-33.886213,151.138154
+"Milray Reserve",park,14050,600,0.043,2.74,-33.835493,151.188938
+"Euroka Street Playground",park,1900,600,0.316,1.78,-33.838254,151.201295
+"Harry's Park",park,600,600,1,0.5,-33.847734,151.210516
+"Pottinger Park",park,600,600,1,0.56,-33.856201,151.206852
+"March Street Reserve",park,1175,600,0.511,5.18,-33.882629,151.253153
+"Solander Garden",garden,550,550,1,1.67,-33.866183,151.2176
+"Dog Off Leash Area",dog_park,2475,525,0.212,9.32,-33.796481,151.135339
+"O'Connor Reserve",park,7050,525,0.074,3.92,-33.866297,151.17183
+"Metcalfe Park",park,4975,525,0.106,2.04,-33.865961,151.19604
+"Punt Park",park,625,500,0.8,9.88,-33.837352,151.105493
+"Marmion Lane Reserve",park,600,500,0.833,7.38,-33.84612,151.131248
+"Colgate Avenue Reserve",park,3125,500,0.16,2.15,-33.856548,151.187995
+"Clifton Street Road Reserve",park,575,500,0.87,1.77,-33.838794,151.200351
+"Goomerah Crescent Reserve",park,550,500,0.909,3.21,-33.871235,151.236838
+"David Joel Reserve",park,650,500,0.769,4.43,-33.875721,151.249436
+"Watson Road Reserve",park,1050,475,0.452,0.87,-33.858696,151.205271
+"Duff Reserve",park,625,475,0.76,3.96,-33.864212,151.251048
+"Donegal Reserve",park,775,450,0.581,8.12,-33.779402,151.219574
+"Paddington Community Garden",garden,1000,450,0.45,4.13,-33.882284,151.23701
+"George Dan Reserve",park,1525,450,0.295,7,-33.911768,151.235963
+"Salerwong Reserve",park,900,425,0.472,10.44,-33.800259,151.116631
+"Quarantine Boat Depot Beach",beach,425,425,1,1.66,-33.845098,151.1949
+"Gallimore Reserve",park,450,425,0.944,1.57,-33.856837,151.194593
+"The Paddock",park,1050,425,0.405,0.73,-33.857326,151.205594
+"Yellowwood Education Garden",garden,425,425,1,1.66,-33.86591,151.218082
+"Utz Reserve",park,425,400,0.941,5.44,-33.843822,151.152742
+"Milson Park",park,13225,400,0.03,0.97,-33.844371,151.215095
+"Edgecliff Square",park,1400,400,0.286,3.94,-33.879653,151.237833
+"Reserve Park",park,400,400,1,3.76,-33.830891,151.242294
+"Kendall Reserve",park,6825,375,0.055,8.93,-33.847453,151.114356
+"Victoria Wharf Reserve",park,600,375,0.625,6.38,-33.841217,151.278353
+"Johnstons Lookout",park,2875,375,0.13,6.05,-33.859149,151.275495
+"The Coal Loader",park,8000,350,0.044,1.82,-33.844076,151.193707
+"Quarantine Boat Depot",park,1725,350,0.203,1.63,-33.845518,151.194986
+"Robson Park",park,36875,325,0.009,6.54,-33.871253,151.143843
+"Marjorie York Park",park,1450,325,0.224,5.54,-33.820693,151.164271
+"Buruwan Park",park,475,325,0.684,4.17,-33.871838,151.172196
+"David Earle Reserve",park,725,325,0.448,1.59,-33.840862,151.200272
+"Nita McCrae Park",park,775,325,0.419,0.93,-33.858657,151.204129
+"Rowland Park",park,63825,325,0.005,8.87,-33.930887,151.228019
+"Knoll Park",park,9100,300,0.033,2.66,-33.868682,151.189715
+"Doris Fitton Park",park,1175,300,0.255,1.62,-33.837676,151.209988
+"Ilbery Reserve",park,2500,300,0.12,2.07,-33.835495,151.220636
+"Randwick Peace Park",park,1650,300,0.182,6.69,-33.905918,151.243687
+"Gibsons Beach Reserve",park,1600,300,0.188,6.55,-33.846818,151.281124
+"Johnson Park",park,16175,275,0.017,8.68,-33.901586,151.137868
+"Mornington Reserve",park,8725,275,0.032,4.68,-33.837761,151.163187
+"Argyle Place Park",park,1925,275,0.143,0.88,-33.858391,151.204682
+"Foundation Park",park,400,275,0.688,0.71,-33.858302,151.208061
+"Phillips Street Playground",park,475,275,0.579,1.8,-33.83743,151.218622
+"Drivers Triangle",garden,3725,275,0.074,3.81,-33.886023,151.218308
+"Rose Bay Community Garden",garden,950,275,0.289,5.69,-33.876822,151.264655
+"Spyglass Park",park,1675,250,0.149,9.46,-33.840697,151.109376
+"Bradfield Park North",park,16050,250,0.016,0.81,-33.844961,151.211154
+"Kenneth Bolton Lookout",park,250,250,1,2.39,-33.83124,151.216281
+"Gumbooyah Reserve",park,20525,250,0.012,10.01,-33.772195,151.260588
+"Apex Park",park,675,225,0.333,4.69,-33.856804,151.160347
+"Harbour View Lookout",grass,325,225,0.692,1.38,-33.847063,151.197164
+"Barney & Bligh Reserve",park,1075,225,0.209,0.78,-33.85915,151.209175
+"Jessie Street Gardens",park,1450,225,0.155,1.13,-33.862442,151.210264
+"Reservoir Park",park,1975,225,0.114,4.14,-33.823801,151.239575
+"Rodd Island",nature_reserve,12950,200,0.015,5.45,-33.863697,151.153428
+"Bob Gordon Reserve",park,600,200,0.333,0.94,-33.844493,151.206737
+"Lane Cove Bus Interchange",park,1400,175,0.125,5.74,-33.812166,151.171397
+"Kurraba Community Garden",garden,200,175,0.875,1.45,-33.844411,151.223174
+"Daffodil Park",park,425,175,0.412,2.58,-33.873957,151.220831
+"Lachlan Reserve",park,838575,175,0,5.99,-33.903439,151.231216
+"Lewis Herman Reserve",park,3750,150,0.04,9.14,-33.894137,151.125698
+"Riverview 1st Field",recreation_ground,25200,150,0.006,5.63,-33.826181,151.158527
+"Greenwich Baths",beach,4300,150,0.035,2.87,-33.84115,151.182688
+"Ballast Point Reserve",park,775,150,0.194,2.55,-33.850591,151.183252
+"Wyagdon Street North Reserve",park,875,150,0.171,2.33,-33.831446,151.214144
+"McIntosh Lane Reserve",park,475,150,0.316,2.37,-33.83105,151.214197
+"East Crescent Reserve Lookout",park,150,150,1,0.68,-33.848402,151.20502
+"Parbury Lane Park",park,200,150,0.75,0.49,-33.855765,151.207435
+"Bed Boyd Road Park",park,525,150,0.286,1.4,-33.840884,151.217363
+"Paddington Reservoir Gardens",park,4075,150,0.037,3.95,-33.885285,151.226685
+"Loftus Reserve",park,425,150,0.353,3.38,-33.874155,151.236159
+"Elm's Reserve",park,750,150,0.2,4.87,-33.888321,151.240675
+"Rodney Reserve",park,50525,150,0.003,7.15,-33.874519,151.28324
+"Pidding Park",park,32200,125,0.004,9.33,-33.81195,151.122167
+"Blue Hole",nature_reserve,228125,125,0.001,10.79,-33.777147,151.136545
+"Saint Malo Reserve",park,7525,125,0.017,6.44,-33.831835,151.145569
+"Chiswick Park",park,2800,125,0.045,6.43,-33.847255,151.141442
+"East Crescent Reserve",park,125,125,1,0.68,-33.848436,151.204993
+"Finian Reserve",park,425,125,0.294,8.99,-33.771202,151.209617
+"Reserve Street Road Reserve",park,450,125,0.278,1.9,-33.836565,151.218992
+"Lady Gowrie Lookout",park,600,125,0.208,0.83,-33.85097,151.219532
+"Curraghbeena Point Lookout",park,275,125,0.455,2.35,-33.843485,151.233806
+"Froggatt Crescent Reserve",park,725,100,0.138,9.27,-33.879312,151.115881
+"Sequoia Park",park,4975,100,0.02,12.61,-33.763212,151.125986
+"Parramatta River Regional Park",nature_reserve,91775,100,0.001,7.48,-33.840688,151.131086
+"Cawarrah Park",park,625,100,0.16,6.51,-33.793628,151.208357
+"King Park",park,650,100,0.154,4.68,-33.810106,151.209711
+"Holdsworth Road Reserve",park,400,100,0.25,1.74,-33.837043,151.215274
+"Westleigh Lane Road Reserve",park,125,100,0.8,2.11,-33.834627,151.219281
+"Onslow Street Reserve",park,325,100,0.308,6.68,-33.876715,151.276675
+"Little Manly Point",park,30850,100,0.003,8.65,-33.80788,151.287536
+"Bidgee Park",park,2200,75,0.034,9.85,-33.809716,151.117223
+"War Memorial Park",park,13825,75,0.005,5.25,-33.878618,151.163635
+"Eve Sharpe Reserve",park,1050,75,0.071,6.32,-33.897827,151.169742
+"Thomson Park",park,16200,75,0.005,5.16,-33.811304,151.184226
+"Lloyd Rees Lookout",park,75,75,1,0.75,-33.848014,151.204324
+"Anderson Street Road Reserve",park,200,75,0.375,1.93,-33.836601,151.219912
+"Spains Wharf",park,350,75,0.214,1.51,-33.842297,151.221769
+"Rose Garden",garden,75,75,1,1,-33.860117,151.216011
+"Herron Park",park,400,75,0.188,2.34,-33.843253,151.23353
+"Rea Reserve",park,825,50,0.061,5.36,-33.84294,151.153889
+"The Zig Zag",park,950,50,0.053,1.73,-33.85495,151.192249
+"Westleigh Street Road Reserve",park,100,50,0.5,2.01,-33.835856,151.219929
+"Beulah Street Reserve",park,350,50,0.143,0.6,-33.851423,151.217073
+"Macleay Reserve",park,1475,50,0.034,2.8,-33.871751,151.229974
+"Moncur Reserve",park,1725,50,0.029,4.52,-33.88653,151.237211
+"Kotara Park",park,19250,25,0.001,12.24,-33.786681,151.104353
+"Silkstone Park",park,4825,25,0.005,9.35,-33.841147,151.11051
+"Warraroon Reserve",park,44075,25,0.001,5.04,-33.823019,151.169018
+"Endeavour Playground",park,575,25,0.043,4.27,-33.826175,151.176723
+"Propsting Reserve",park,925,25,0.027,3.36,-33.827186,151.190413
+"Sugar Works Reserve",park,3250,25,0.008,2.14,-33.838414,151.194555
+"Mary French Reserve",park,350,25,0.071,1.02,-33.84528,151.203535
+"Kesterton Park",park,3125,25,0.008,1.09,-33.844728,151.218299
+"Eora Park",park,1250,25,0.02,5.88,-33.892377,151.252226
+"Weerona Reserve",park,18250,0,0,13.75,-33.76518,151.104871
+"Lane Cove National Park",nature_reserve,183700,0,0,13.74,-33.762855,151.107862
+"Pioneer Park",park,25550,0,0,12.9,-33.776642,151.104856
+"Watts Park",park,1425,0,0,11.91,-33.792956,151.103382
+"Top Ryde Park",park,850,0,0,10.74,-33.81301,151.104592
+"Wandoo Reserve",park,2425,0,0,10.71,-33.816546,151.103188
+"Cleves Park",park,4700,0,0,10.4,-33.826294,151.10271
+"Hoffman Park",park,1175,0,0,10.06,-33.829131,151.105581
+"Shaw Reserve",park,2550,0,0,5.01,-33.887195,151.176404
+"Younger Reserve",park,2425,0,0,9.95,-33.843452,151.103716
+"Howse Park",park,4625,0,0,9.85,-33.846836,151.104485
+"Rothwell Park",park,24325,0,0,9.83,-33.859983,151.10487
+"Queen Elizabeth Park",park,77125,0,0,10.02,-33.862539,151.103128
+"Sensory garden",garden,450,0,0,10.17,-33.872319,151.103428
+"Woodstock Park",park,10500,0,0,10.39,-33.881845,151.104165
+"Rosedale Reserve",park,23825,0,0,11.38,-33.902037,151.10314
+"Bowden Reserve",park,1050,0,0,11.07,-33.898807,151.104918
+"Broad Street Reserve",park,4500,0,0,11.18,-33.899424,151.103979
+"Lofts Garden",park,4275,0,0,11.64,-33.907123,151.103509
+"Viking Street Reserve",park,825,0,0,12.58,-33.923055,151.10452
+"Biara Avenue Reserve",park,1725,0,0,12.61,-33.923762,151.104797
+"KIngsbury Reserve",park,5475,0,0,13.62,-33.936518,151.103678
+"Kookaburra Reserve",park,3225,0,0,13.84,-33.939947,151.104286
+"Waterloo Park",park,108650,0,0,7.81,-33.812429,151.141105
+"Trafalgar Reserve",park,3900,0,0,13.34,-33.768711,151.107026
+"Talavera reserve",park,1950,0,0,13.14,-33.767079,151.112012
+"Little Lost Library Park",park,11300,0,0,12.09,-33.777903,151.11516
+"Greenwood Park",park,142300,0,0,11.6,-33.786143,151.11364
+"Dunbar Park",park,34650,0,0,12.41,-33.780744,151.107582
+"Kenneth Park",park,1375,0,0,11.7,-33.787803,151.110676
+"Australia II Park",park,2550,0,0,12.19,-33.782164,151.109205
+"Liberty Park",park,775,0,0,12.13,-33.782,151.110287
+"Lucinda Park",park,550,0,0,11.96,-33.787851,151.106996
+"Santa Rosa Park",park,51000,0,0,11.38,-33.795888,151.10794
+"Jordan Park",park,1300,0,0,11.88,-33.78928,151.106822
+"Flinders Park",park,13025,0,0,11.36,-33.792711,151.110792
+"Catherine Park",park,575,0,0,11.67,-33.788512,151.110312
+"Tindarra Reserve",park,7900,0,0,11.39,-33.790193,151.112637
+"Yamble Reserve",park,18825,0,0,11.09,-33.800713,151.10797
+"Kulgoa Reserve",park,1050,0,0,10.83,-33.804014,151.10899
+"Smalls Park",park,20325,0,0,10.96,-33.799145,151.11089
+"Henri Dunant Park",park,1600,0,0,10.83,-33.800519,151.111406
+"Booral Reserve",park,1725,0,0,10.62,-33.799239,151.11508
+"Ryde Park",park,55175,0,0,10.3,-33.814205,151.109113
+"Burrows Park",park,76050,0,0,2.19,-33.863701,151.191454
+"Princes Park",park,50050,0,0,9.56,-33.778998,151.156206
+"Cudal Reserve",park,7850,0,0,9.64,-33.82281,151.112663
+"Parry Park",park,7550,0,0,9.8,-33.822715,151.110889
+"Tyagarah Park",park,18100,0,0,9.41,-33.823571,151.115059
+"Mallee Reserve",park,13325,0,0,9.25,-33.824003,151.116608
+"Queen Victoria Jubilee Fountain",park,400,0,0,10.2,-33.816371,151.109208
+"Lardelli Park",park,16775,0,0,10.05,-33.819937,151.109257
+"Tennyson Park",park,55975,0,0,6.31,-33.819463,151.154951
+"Donnelly Park",park,550,0,0,9.69,-33.82581,151.110882
+"Bremner Park",park,15050,0,0,9.23,-33.825805,151.116188
+"Morrison Bay Park",park,73200,0,0,9.41,-33.828897,151.112947
+"Putney Park",park,43550,0,0,9.65,-33.832695,151.109075
+"Raven Point Reserve",park,250,0,0,8.94,-33.837023,151.115813
+"Jessie Stewart Reserve",park,10050,0,0,9.65,-33.857839,151.106684
+"Greenlees Park",park,14925,0,0,9.62,-33.856644,151.106919
+"Luke Avenue Reserve",park,700,0,0,9.54,-33.870389,151.109976
+"Monash Reserve",park,3850,0,0,9.25,-33.872904,151.113891
+"King Edward Street Reserve",park,975,0,0,9.13,-33.87094,151.114583
+"Prowse Reserve",park,2250,0,0,9.26,-33.871496,151.113369
+"Reed Reserve",park,2175,0,0,9.56,-33.882998,151.114216
+"Martin Reserve",park,2350,0,0,10.55,-33.894047,151.108244
+"Keith Smith Park",park,7775,0,0,10.18,-33.889226,151.110022
+"Croydon Park",park,37075,0,0,10.91,-33.901596,151.108676
+"Lees Park",park,27700,0,0,10.84,-33.904171,151.11147
+"James Foster Reserve",park,650,0,0,10.25,-33.900091,151.115975
+"Tasker Park",park,44125,0,0,11.04,-33.911555,151.114881
+"Oswald Reserve",park,900,0,0,11.35,-33.910016,151.109404
+"Little Tasker Park",park,15050,0,0,10.88,-33.908958,151.114694
+"Saint Mary Mckillop Reserve",park,3450,0,0,11.05,-33.913696,151.116712
+"Scahill Street Reserve",park,2950,0,0,12.23,-33.922886,151.109175
+"Beaumont Park",park,18275,0,0,13.01,-33.933837,151.109713
+"Kingsgrove Avenue Reserve",park,30425,0,0,13.19,-33.937124,151.110849
+"Gilchrist Park",park,13225,0,0,13.51,-33.940018,151.10953
+"Whitbread Park",park,2575,0,0,13.2,-33.940894,151.115443
+"Nairn Gardens",garden,625,0,0,13.07,-33.938507,151.114429
+"Boronga Avenue Reserve",park,1100,0,0,12.21,-33.768212,151.125523
+"Elouera Park",park,6575,0,0,11.84,-33.778497,151.118234
+"Holt Park",park,1200,0,0,10.92,-33.788315,151.120998
+"Quandong Reserve",park,2350,0,0,11.77,-33.78011,151.117393
+"Wilga Park",park,7625,0,0,11.67,-33.780914,151.118063
+"Cottonwood Reserve",park,1175,0,0,11.71,-33.779552,151.11901
+"Kathleen Park",park,650,0,0,10.35,-33.793532,151.123791
+"Nerang Park",park,2325,0,0,9.6,-33.805848,151.123073
+"John Miller Park",park,1250,0,0,9.29,-33.810066,151.123982
+"Hardy Park",park,2825,0,0,9.5,-33.815491,151.118039
+"Westminster Park",park,14050,0,0,8.4,-33.822329,151.127364
+"Peel Park",park,16275,0,0,8.73,-33.828444,151.120771
+"Yarluke Reserve",park,1025,0,0,8.64,-33.825161,151.123158
+"Bill Mitchell Park",recreation_ground,35800,0,0,8.72,-33.831737,151.11971
+"Darri Reserve",park,825,0,0,8.16,-33.834032,151.125278
+"Boyla Reserve",park,900,0,0,8.11,-33.834686,151.125588
+"Looking Glass Bay Park",park,24300,0,0,7.94,-33.83835,151.126528
+"Glades Bay Park",park,41950,0,0,8.5,-33.835003,151.12121
+"Banjo Paterson Park",park,22025,0,0,7.81,-33.840404,151.127538
+"Henry Lawson Park",park,13650,0,0,7.88,-33.850155,151.125547
+"Battersea Park",park,13800,0,0,7.87,-33.845831,151.126049
+"Hycraft Reserve",park,575,0,0,8.33,-33.867391,151.122532
+"Kings Park",park,3050,0,0,8.47,-33.867198,151.120987
+"Charles Heath Reserve",park,22700,0,0,8.76,-33.867258,151.117777
+"Bede Spillane Gardens",dog_park,2950,0,0,8.67,-33.877112,151.121852
+"J G McCartney Reserve",park,1075,0,0,8.63,-33.879655,151.123417
+"Hammond Park",park,16525,0,0,8.33,-33.877985,151.126136
+"Bell Reserve",park,500,0,0,8.38,-33.874604,151.124158
+"Albert Parade Reserve",park,4150,0,0,8.81,-33.883004,151.122869
+"Bridges Reserve",park,1025,0,0,9.11,-33.881138,151.118532
+"Anthony Street Reserve",park,650,0,0,9.07,-33.882142,151.119483
+"Rotary Park",park,950,0,0,8.72,-33.883186,151.124086
+"Bill Peters Reserve",park,1725,0,0,9.16,-33.886092,151.120429
+"Pratten Park Bowling Club",park,3525,0,0,9.23,-33.891957,151.122983
+"Cecile Herman Park",park,1825,0,0,9.78,-33.893635,151.11732
+"Western Suburbs Lawn Tennis",park,4850,0,0,9.17,-33.892191,151.123905
+"Pratten Park",park,29175,0,0,9.25,-33.892335,151.123097
+"Rose Street Playground",park,400,0,0,9.1,-33.891988,151.124656
+"Graham Reserve",nature_reserve,54450,0,0,8.79,-33.792915,151.273683
+"Canterbury Park",park,73925,0,0,10.23,-33.904841,151.119927
+"Lesley Muir Reserve",park,17275,0,0,10.84,-33.914141,151.12004
+"Euston Park",park,2825,0,0,9.94,-33.90963,151.128207
+"Warwick Reserve",nature_reserve,2300,0,0,10.56,-33.912737,151.122633
+"Water Bird Sanctuary",park,24075,0,0,10.53,-33.914298,151.124639
+"Sutton Reserve",park,48350,0,0,10.68,-33.91505,151.12322
+"Haynes Reserve",park,5350,0,0,10.96,-33.915557,151.11978
+"Earlwood Oval",park,21275,0,0,11.62,-33.924584,151.119916
+"SJ Harrison Park",park,3550,0,0,12.29,-33.932078,151.118637
+"Girrahween Park",park,5900,0,0,11.7,-33.929994,151.125305
+"Charles Daly Reserve",park,5050,0,0,12.04,-33.934078,151.125251
+"Wolli Creek Regional Park",nature_reserve,178575,0,0,11.38,-33.930161,151.130608
+"Carrisbrook Avenue Reserve",park,1600,0,0,13.1,-33.941802,151.118333
+"Bardwell Valley Parklands",nature_reserve,65025,0,0,12.83,-33.941736,151.122851
+"Ku-ring-gai Bicentennial Park",park,140700,0,0,12.13,-33.763473,151.134238
+"Bandalong Reserve",park,3200,0,0,11.49,-33.767885,151.13857
+"Mountbatten Park",park,1125,0,0,11.56,-33.768631,151.136082
+"Fontenoy Park",park,18275,0,0,11.25,-33.776215,151.130313
+"Yurrah Reserve",nature_reserve,2725,0,0,11.09,-33.777863,151.130664
+"Tirriwan Reserve",park,5075,0,0,10.02,-33.788454,151.133977
+"Moreshead Park",park,650,0,0,9.9,-33.792998,151.130756
+"Ryde Garden Central Park",park,1675,0,0,9.24,-33.795438,151.137659
+"North Ryde Park",park,21550,0,0,8.9,-33.801398,151.136306
+"Brereton Park",park,12975,0,0,8.24,-33.809512,151.137901
+"Buffalo Creek Reserve",park,34975,0,0,7.87,-33.816215,151.137446
+"Tarban Creek Reserve",park,15950,0,0,7.34,-33.833171,151.134799
+"Henley Reserve",park,775,0,0,7.23,-33.84183,151.133559
+"Allison Park",park,5225,0,0,6.98,-33.852095,151.135274
+"Campbell Park",park,46625,0,0,6.38,-33.847768,151.141961
+"Coralie Reserve",park,1650,0,0,7.27,-33.857996,151.132474
+"Storey Park",park,5225,0,0,7.37,-33.863231,151.132146
+"Fred Kelly Reserve",park,625,0,0,7.71,-33.867809,151.129519
+"Stevenson's Reserve",park,1150,0,0,7.64,-33.870371,151.131013
+"Halliday Park",park,15025,0,0,7.7,-33.861795,151.128319
+"Algie Park",park,17725,0,0,7.35,-33.877177,151.13713
+"Wadim Bill Jegorow Reserve",park,16150,0,0,7.76,-33.873558,151.130829
+"Croker Park",park,7350,0,0,7.89,-33.873047,151.12913
+"Haberfield Gardens",park,3775,0,0,7.78,-33.876857,151.132009
+"Federation Place",park,2275,0,0,7.39,-33.879983,151.138065
+"Allman Park",park,6925,0,0,8.61,-33.891972,151.13076
+"Darrell Jackson Gardens",park,8725,0,0,8.12,-33.890813,151.136081
+"Daryl Jackson Gardens",park,1875,0,0,8.12,-33.891211,151.136377
+"Victoria Square",park,3725,0,0,8.86,-33.896651,151.131064
+"John Paton VC Reserve",park,2800,0,0,8.32,-33.892037,151.134525
+"Arlington Recreation Reserve",park,13500,0,0,8.8,-33.902394,151.136941
+"Laxton Reserve",park,6150,0,0,8.9,-33.903427,151.136613
+"Jack Shanahan Park",park,15775,0,0,9.17,-33.909481,151.139169
+"Alison Playground",park,1950,0,0,9.21,-33.908351,151.137327
+"Hurlstone Memorial Reserve",park,5200,0,0,9.65,-33.908595,151.131262
+"Sawyer Reserve",nature_reserve,2425,0,0,10.08,-33.911822,151.128425
+"Joe Poole Reserve",park,975,0,0,9.53,-33.907374,151.131699
+"McPherson Reserve",park,8075,0,0,10.8,-33.923904,151.131629
+"Ron Gosling Reserve",park,8825,0,0,11.55,-33.932068,151.130501
+"Coolibah Reserve",park,35950,0,0,11.48,-33.933144,151.13322
+"Turrella Reserve",park,128225,0,0,10.76,-33.927904,151.137923
+"Albert Park",park,5325,0,0,11.09,-33.92795,151.132382
+"Jinkers Green",park,8175,0,0,10.23,-33.777545,151.145848
+"Patricia Gardner Reserve",park,8550,0,0,10.06,-33.777046,151.149966
+"Allen Park",park,1325,0,0,10.94,-33.773414,151.139708
+"Saw Pit Park",park,425,0,0,10.15,-33.778602,151.145667
+"Honeysuckle Creek Reserve",park,925,0,0,10.65,-33.772095,151.147432
+"Queen Elizabeth Reserve",park,18075,0,0,9.86,-33.779773,151.148963
+"St Crispens Green",park,10550,0,0,10.28,-33.77947,151.142001
+"Chatswood Rotary War Memorial Athletics Field",park,95975,0,0,8.19,-33.800452,151.147705
+"Magdala Park",park,61075,0,0,8.17,-33.804953,151.143057
+"Fairyland Pleasure Grounds",nature_reserve,183275,0,0,8.17,-33.798989,151.149739
+"Blackman Park",park,234775,0,0,7.44,-33.8125,151.145916
+"Lovetts Reserve",park,74450,0,0,6.74,-33.820563,151.148597
+"Fig Tree Park",park,8175,0,0,6.69,-33.832906,151.142255
+"Cunninghams Reach",park,15150,0,0,6.5,-33.826968,151.147328
+"Timbrell Reserve",park,1025,0,0,6.16,-33.83669,151.146786
+"Murray-Prior Reserve",park,7100,0,0,6.55,-33.835473,151.142885
+"Bill Fisher Reserve",park,1150,0,0,5.94,-33.851253,151.146555
+"Taplin Park",park,56625,0,0,5.76,-33.84997,151.148562
+"Cambridge Road Reserve",park,7725,0,0,5.76,-33.8436,151.149339
+"Raymond Avenue Reserve",park,1450,0,0,5.95,-33.845431,151.146883
+"Lysaght Park",park,28250,0,0,6.52,-33.852269,151.140236
+"Howley Park",park,4175,0,0,6.19,-33.843745,151.144638
+"Russell Park",park,16575,0,0,6.27,-33.853298,151.142973
+"Larkins Reserve",park,2175,0,0,6.54,-33.863593,151.141309
+"Richard Murden Reserve",park,39700,0,0,6.47,-33.876936,151.147366
+"Hawthorne Canal Reserve",park,4600,0,0,6.56,-33.879218,151.147584
+"Hawthorne Parade Park",park,1750,0,0,6.19,-33.87315,151.148717
+"Richard Stanton Memorial Garden",park,27200,0,0,6.94,-33.882101,151.144774
+"Kegworth Public School Playground",park,6075,0,0,6.97,-33.886798,151.147731
+"Lambert Park",park,4100,0,0,6.88,-33.884508,151.147134
+"Cadigal Reserve",dog_park,15450,0,0,7.48,-33.891088,151.144606
+"Carrington Street Playground",park,1750,0,0,8.12,-33.89496,151.139391
+"Harvest Park",park,3000,0,0,7.75,-33.893214,151.14278
+"Flour Mill Community Veggie Garden",garden,25,0,0,7.81,-33.89387,151.142622
+"Lewisham West Off-Leash Dog Park",dog_park,600,0,0,7.69,-33.893516,151.143868
+"Hoskins Park",park,5825,0,0,8.39,-33.89973,151.140148
+"Graeme Green",park,6075,0,0,8.39,-33.90452,151.145123
+"Mallam Reserve",park,150,0,0,8.49,-33.903183,151.142215
+"Denison Road Playground Community Garden",garden,325,0,0,8.47,-33.90123,151.140495
+"Gilbert Barry Reserve",park,500,0,0,8.72,-33.908122,151.144409
+"Louisa Lawson Reserve",park,2900,0,0,9.08,-33.915768,151.148806
+"Ness Park",park,1950,0,0,8.68,-33.910567,151.148213
+"Tom Kenny Reserve",park,975,0,0,9.13,-33.912039,151.142804
+"Rowe Playground",park,475,0,0,9.1,-33.909316,151.140103
+"AB Crofts Playground",park,1025,0,0,9.48,-33.914015,151.139824
+"Steel Park",park,61750,0,0,9.79,-33.921526,151.1451
+"H J Mahony Memorial Reserve",park,44150,0,0,10.03,-33.921967,151.141685
+"Warren Park",park,15825,0,0,9.58,-33.922121,151.149764
+"Richardsons Lookout",park,9150,0,0,9.49,-33.921295,151.150173
+"Day Street Reserve",park,350,0,0,9.41,-33.918421,151.147102
+"Premier Street Reserve",park,900,0,0,9.33,-33.918036,151.147942
+"Bonar Street Park",park,1875,0,0,10.7,-33.932405,151.146306
+"Almond Street Reserve",park,1900,0,0,10.78,-33.934225,151.148049
+"Empress Reserve",park,850,0,0,10.73,-33.934204,151.149097
+"Arncliffe Park",park,35925,0,0,11.19,-33.935448,151.142351
+"Belmore St Reserve",park,850,0,0,10.98,-33.935253,151.145943
+"Marinea Street Reserve",park,1900,0,0,11.5,-33.941405,151.147345
+"Wooroona Reserve",park,1425,0,0,11.03,-33.936752,151.147823
+"Dorman Crescent Walk",park,850,0,0,9.76,-33.777902,151.154388
+"Sir Phillip Game Reserve",nature_reserve,189200,0,0,9.2,-33.78268,151.156626
+"Sir Phillip Game Reserve South",park,28575,0,0,8.81,-33.787039,151.156283
+"Burraga Place Park",park,900,0,0,9.24,-33.780364,151.160242
+"5 Blue Wren",recreation_ground,217800,0,0,8.52,-33.791516,151.154305
+"4 Illoura",recreation_ground,175,0,0,8.67,-33.790946,151.15257
+"3 Spoonbill",recreation_ground,2575,0,0,8.55,-33.791583,151.153635
+"Alfred Cook Park",park,3300,0,0,8.25,-33.793236,151.156432
+"Fullers Park",park,45400,0,0,8.04,-33.792006,151.16244
+"Airmans Park",park,2675,0,0,8.9,-33.789278,151.151063
+"Kobada Park",park,14700,0,0,8.11,-33.795394,151.15563
+"Greens Flat",park,7475,0,0,8.13,-33.794364,151.156733
+"College Creek Lookout",nature_reserve,62950,0,0,8.45,-33.789876,151.15827
+"Mowbray Park",park,172075,0,0,7.8,-33.800403,151.153748
+"Mulhall Park",park,1000,0,0,7.75,-33.798239,151.157525
+"Mindarie Park",park,5800,0,0,7.16,-33.80619,151.156568
+"Kingsford-Smith Park",park,1225,0,0,7.48,-33.802718,151.155808
+"Charish Park",park,2325,0,0,6.51,-33.813046,151.158418
+"Hands Quarry Reserve",park,21750,0,0,6.86,-33.810645,151.15582
+"Alder Ave Playground",park,600,0,0,7.35,-33.808055,151.151517
+"Henley Playground",park,2225,0,0,7.08,-33.809852,151.15352
+"Tantallon Park",park,19775,0,0,6.74,-33.80919,151.159392
+"Nichols Reserve",park,1525,0,0,6.33,-33.813142,151.160885
+"Cullen Street Reserve",park,1650,0,0,6.9,-33.814237,151.151663
+"Best Street Reserve",park,1075,0,0,6.48,-33.817001,151.154867
+"Ludowici Reserve",park,6425,0,0,6.41,-33.817863,151.155086
+"Hughes Park Community Garden",garden,225,0,0,6.49,-33.821416,151.151068
+"Burns Bay Reserve",park,44075,0,0,6.28,-33.822173,151.153262
+"Linley Point Reserve",park,13375,0,0,6.41,-33.823178,151.15082
+"Linley Point",park,1325,0,0,6.33,-33.825609,151.150173
+"Tambourine Bay Reserve",park,26225,0,0,5.43,-33.827408,151.160155
+"Harry Shelley Memorial Playground",park,925,0,0,5.93,-33.834511,151.150195
+"Lyndhurst Reserve",park,675,0,0,5.7,-33.83731,151.151743
+"Hillman Orchard",park,575,0,0,5.53,-33.834636,151.154787
+"Fern Road Park",park,2900,0,0,4.94,-33.842124,151.158688
+"Drummoyne Park",park,37850,0,0,5.58,-33.851153,151.150459
+"Montague Park",park,5325,0,0,5.43,-33.858795,151.152583
+"Leichhardt Park",park,64225,0,0,5.57,-33.867999,151.153548
+"Callan Park",park,308425,0,0,5.08,-33.865258,151.158098
+"Waterfront Green",park,9350,0,0,5.11,-33.865512,151.157771
+"Blackmore Park",park,14500,0,0,6.11,-33.87482,151.150431
+"North Street Playground",park,100,0,0,6.05,-33.87773,151.152857
+"Square Reserve",park,400,0,0,6.14,-33.877754,151.151841
+"36th Battalion Park",park,8525,0,0,5.59,-33.88071,151.160885
+"Ibrox Park",park,3050,0,0,5.75,-33.880898,151.158855
+"Wangal Nura Park",park,1975,0,0,6.78,-33.886654,151.150159
+"Marr Reserve",park,2200,0,0,6.5,-33.885695,151.153011
+"Pine Square Reserve",park,900,0,0,5.95,-33.885005,151.159819
+"Marlborough Street Playground",park,575,0,0,6.24,-33.882701,151.154005
+"Petersham Park",park,36500,0,0,7.04,-33.891527,151.150979
+"Brighton Street Reserve",park,3350,0,0,6.75,-33.891871,151.155391
+"Quinn Playground",park,875,0,0,6.37,-33.8889,151.157711
+"Henson Park",park,54400,0,0,7.49,-33.9036,151.158056
+"Wilkins Green",garden,6650,0,0,7.57,-33.901543,151.154177
+"Marrickville Park",park,36075,0,0,7.75,-33.902043,151.152003
+"Jarvie Park",park,6650,0,0,7.93,-33.907423,151.156124
+"McNeilly Park",park,11200,0,0,8.76,-33.913555,151.151035
+"Braddock Playground",park,450,0,0,8.41,-33.91493,151.159462
+"O'Hara Street Playground",park,925,0,0,8.5,-33.913772,151.155865
+"Petersham Road Reserve",park,1025,0,0,8.04,-33.907734,151.154704
+"Murdoch Playground",park,300,0,0,7.86,-33.908322,151.158719
+"Mackey Park",park,52075,0,0,9.34,-33.922406,151.154922
+"Gough Whitlam Park",park,78900,0,0,9.58,-33.923592,151.152406
+"Tempe Reserve",park,108550,0,0,9.81,-33.929715,151.159507
+"Waterworth Park",park,108675,0,0,9.81,-33.926228,151.152591
+"Dharaggang Park",park,2225,0,0,10.28,-33.930826,151.15181
+"Discovery Park Community Garden",park,2150,0,0,9.99,-33.929357,151.154897
+"Mount Olympus Heritage Gardens",garden,4425,0,0,10.01,-33.929839,151.155411
+"Village Square",park,850,0,0,10.08,-33.929518,151.153346
+"Station Park",park,925,0,0,9.92,-33.928647,151.154883
+"Waterfront Park",park,9375,0,0,3.22,-33.872319,151.185599
+"Cahill Park",park,67550,0,0,10.22,-33.932275,151.15604
+"Kendrick Park",park,20975,0,0,9.63,-33.926705,151.157119
+"Ajax Reserve",park,725,0,0,10.67,-33.934938,151.151702
+"Eve Street Reserve",park,6750,0,0,11.06,-33.939677,151.15318
+"Abbotsholme Glen",park,1775,0,0,10.8,-33.764052,151.161348
+"Swain Gardens",garden,12925,0,0,10.08,-33.767435,151.171601
+"Selkirk Park",park,3550,0,0,10.5,-33.766819,151.161881
+"Lindfield Village Green",park,4125,0,0,9.37,-33.774784,151.170292
+"Ibbitson Park",park,1900,0,0,9.79,-33.772212,151.166143
+"Lindfield Rotary Park",park,775,0,0,9.51,-33.774215,151.168189
+"Abingdon Road Reserve",park,1075,0,0,8.6,-33.786332,151.161707
+"Loyal Henry Park",park,21125,0,0,8.25,-33.786547,151.16885
+"Edenborough Park",park,15975,0,0,8.89,-33.78321,151.16193
+"Two Turners Reserve",park,2950,0,0,8.87,-33.781253,151.166588
+"Millwood Park",park,525,0,0,8.74,-33.781049,151.170372
+"Blue Gum Reserve",nature_reserve,100275,0,0,7.54,-33.79384,151.169118
+"Greville Street Reserve",park,7350,0,0,7.59,-33.793398,151.168777
+"Ferndale Park",park,68925,0,0,6.9,-33.800083,151.170103
+"St Peter's Green",park,775,0,0,6.79,-33.805542,151.163246
+"Djanaba Park",park,750,0,0,6.86,-33.805842,151.161748
+"The Canopy",village_green,5775,0,0,5.77,-33.813414,151.169233
+"Stringybark Reserve",grass,9800,0,0,5.98,-33.809344,151.171588
+"Turrumburra Park",park,4575,0,0,6.4,-33.810749,151.162607
+"Cox's Lane Playground",park,675,0,0,5.96,-33.812706,151.16704
+"Finlayson Street Playground",park,1875,0,0,6.32,-33.811466,151.162939
+"Wharf Road Reserve",park,1125,0,0,5,-33.832017,151.162468
+"Shaw Playground",park,2125,0,0,4.75,-33.825837,151.170303
+"Woolwich Baths Beach",beach,400,0,0,4.08,-33.839311,151.169424
+"Woolwich Lookout",park,1100,0,0,3.93,-33.837778,151.171929
+"Paringa Reserve",park,3075,0,0,3.77,-33.854926,151.170073
+"Dunlop Reserve",park,11175,0,0,4.35,-33.854855,151.163835
+"Dickson Green",park,950,0,0,4.16,-33.860465,151.166837
+"Easton Park",park,19950,0,0,4.17,-33.869173,151.17051
+"King George Park",park,34350,0,0,4.54,-33.862223,151.163152
+"Whites Creek Valley Park",park,22350,0,0,4.93,-33.878722,151.167894
+"Hudson Street Reserve",park,1000,0,0,4.63,-33.877161,151.170565
+"Gray Street Reserve",park,950,0,0,4.54,-33.876342,151.171031
+"Ryan Street Reserve",park,300,0,0,4.53,-33.87216,151.167895
+"Whites Creek Food Forest",garden,1400,0,0,4.91,-33.878195,151.167688
+"Whites Creek Community Garden",garden,1350,0,0,4.97,-33.87871,151.167398
+"Pritchard Street Reserve",park,1700,0,0,4.37,-33.873687,151.171081
+"Cohen Park",park,24725,0,0,4.67,-33.875844,151.168885
+"Evan Jones Playground",park,4475,0,0,5.44,-33.883266,151.165198
+"Mayes Street Reserve",park,1150,0,0,5.37,-33.883221,151.166057
+"Style Street Reserve",park,1100,0,0,5.32,-33.882722,151.166245
+"Magic Lane",garden,200,0,0,5.61,-33.885421,151.164963
+"Nestor Park",park,475,0,0,5.87,-33.88682,151.162634
+"Crammond Park",park,1175,0,0,6.53,-33.895098,151.162313
+"Weekley Park",park,8025,0,0,6.01,-33.891328,151.165656
+"Montague Gardens",park,3125,0,0,6.35,-33.8962,151.166666
+"Bain Playground",park,850,0,0,5.8,-33.891648,151.169439
+"Whiteley Reserve",park,525,0,0,5.85,-33.891491,151.168376
+"Enmore Park",park,34400,0,0,6.94,-33.904452,151.169372
+"Ryan Park",park,3925,0,0,6.57,-33.898122,151.165751
+"Newington Road Playground",park,350,0,0,6.78,-33.900855,151.166225
+"Wicks Park",park,8875,0,0,7.75,-33.909635,151.16297
+"Francis Playground",park,325,0,0,7.91,-33.914706,151.169385
+"Memory Reserve",park,1375,0,0,8.17,-33.916101,151.166636
+"Fraser Park",recreation_ground,27175,0,0,8.29,-33.91523,151.162364
+"Tillman Park",park,18575,0,0,8.35,-33.916853,151.164461
+"Sydenham Green",park,36950,0,0,8.22,-33.917353,151.168203
+"Tempe Lands",park,100700,0,0,9.42,-33.927571,151.163589
+"Station Street Reserve",park,300,0,0,9.48,-33.927147,151.161333
+"Lindfield Oval",recreation_ground,53275,0,0,9.62,-33.769265,151.180337
+"Roseville Park",park,37150,0,0,8.9,-33.776038,151.180547
+"Macks Place",park,1025,0,0,9.43,-33.772486,151.175475
+"Roseville Memorial Park",park,1600,0,0,7.98,-33.785797,151.177762
+"Anglo Park",park,3425,0,0,7.2,-33.794452,151.175282
+"Kenneth Slessor Park",park,3225,0,0,6.81,-33.797432,151.1776
+"Bartels Park",park,2725,0,0,6.95,-33.797351,151.17441
+"Hotham Street Reserve",park,1400,0,0,7.41,-33.790797,151.179205
+"Chatswood Park",park,26600,0,0,6.37,-33.800199,151.181688
+"Whitton Park",park,1475,0,0,6.57,-33.799713,151.177878
+"Wallace Park Reserve",park,850,0,0,6.41,-33.802602,151.175214
+"Garden of Remembrance",garden,2025,0,0,6.6,-33.798033,151.181281
+"Sutherland Park",park,2675,0,0,4.76,-33.814449,151.186346
+"Permapatch Community Garden",garden,1050,0,0,5.95,-33.806036,151.178083
+"Helen Street Reserve",park,8675,0,0,5.85,-33.807847,151.176672
+"Jersey Road Reserve",park,3725,0,0,5.31,-33.811113,151.181455
+"Wickham Park",park,1950,0,0,5.46,-33.809891,151.180585
+"Elsie Wearn Park",park,700,0,0,5.61,-33.807744,151.181912
+"Goodlet Reserve",park,3800,0,0,5.8,-33.809428,151.174791
+"Kimberley Playground",park,2275,0,0,5.19,-33.816206,151.17493
+"Sydney Cowell Park",park,750,0,0,4.99,-33.817174,151.176997
+"Woodford Bay Park",park,500,0,0,4.4,-33.827581,151.173507
+"View Street Reserve",park,925,0,0,3.59,-33.836703,151.176732
+"Onions Point Reserve",park,1075,0,0,3.39,-33.83612,151.179588
+"""Park with No Name""",park,1100,0,0,3.07,-33.851935,151.177546
+"Issy Wyner Reserve",park,300,0,0,2.72,-33.856361,151.181689
+"Elkington Park",park,30650,0,0,3.45,-33.853712,151.173476
+"Punch Park",park,8625,0,0,3.07,-33.860817,151.179098
+"Ann Cashman Reserve",park,3775,0,0,3.4,-33.858523,151.174755
+"Goodsir Street Reserve",park,1275,0,0,3.42,-33.862161,151.175644
+"Hinsby Park",park,3775,0,0,4.58,-33.878831,151.172837
+"Harold Park",park,35600,0,0,4.1,-33.877663,151.178565
+"AV Henry Reserve",park,3300,0,0,4.32,-33.878842,151.176609
+"Stewart Street Reserve",park,1175,0,0,3.16,-33.876406,151.192546
+"Jubilee Park",park,53200,0,0,3.9,-33.874911,151.17849
+"St. John's Oval",recreation_ground,28450,0,0,4.69,-33.887049,151.181879
+"Arthur (Paddy) Gray Reserve",park,3375,0,0,4.01,-33.879765,151.182532
+"Smith, Hogan & Spindler Parks",park,12350,0,0,4.55,-33.881073,151.17574
+"Arundel Street Reserve",park,225,0,0,4.5,-33.884957,151.181819
+"Douglas Grant Memorial Park",park,1500,0,0,4.95,-33.884596,151.173869
+"Larkin Street Park",park,1125,0,0,4.52,-33.88455,151.180817
+"Canal Reserve",park,3750,0,0,4.47,-33.880444,151.17612
+"Minogue Crescent Reserve",park,1975,0,0,4.41,-33.880372,151.177053
+"John Victor McMahon Reserve",park,975,0,0,4.49,-33.880766,151.176233
+"Badu Park",park,1475,0,0,4.76,-33.883283,151.175144
+"Orphan School Creek",park,14750,0,0,4.58,-33.883117,151.177761
+"Lewis Hoad Reserve",park,2550,0,0,4.28,-33.88034,151.178962
+"Matheison Street Reserve",park,325,0,0,5.15,-33.886281,151.172857
+"Lyons Road Reserve",park,225,0,0,4.75,-33.885937,151.178923
+"Daranggara Park",park,1575,0,0,4.74,-33.885515,151.178573
+"Camperdown Memorial Rest Park",park,34250,0,0,5.57,-33.894641,151.178363
+"Camperdown Park",park,30425,0,0,5.17,-33.888947,151.176287
+"O’Dea Reserve",park,17600,0,0,5.48,-33.890954,151.173835
+"Peter Cotter Reserve",park,175,0,0,5.48,-33.891695,151.174974
+"George Smith Playground",park,475,0,0,5.74,-33.894187,151.174396
+"Oxford Street Reserve",park,650,0,0,5.93,-33.896824,151.175251
+"M.J Hayes Playground",park,150,0,0,5.34,-33.894083,151.182098
+"Green Bans Park",park,2875,0,0,5.74,-33.898146,151.182012
+"Matt Hogan Reserve",park,2125,0,0,6.41,-33.902913,151.177274
+"Enmore TAFE Park",park,4825,0,0,6.49,-33.902194,151.174096
+"Peace Reserve",park,550,0,0,6.34,-33.903089,151.179311
+"Pearl St Reserve",park,250,0,0,6.65,-33.905502,151.177696
+"Salmon Playground",park,1375,0,0,6.2,-33.901009,151.177833
+"Mrs Isabella Hill Rest Area",park,1750,0,0,6.07,-33.901201,151.181305
+"Rochford Street Reserve",park,650,0,0,6.14,-33.90221,151.182138
+"Union Street Reserve",park,150,0,0,6.25,-33.902828,151.180938
+"Lillian Fowler Reserve",park,2650,0,0,6.01,-33.900121,151.18019
+"Seating Area and Garden",park,125,0,0,6.74,-33.906246,151.177221
+"Gowrie Street Reserve",park,650,0,0,6.22,-33.90234,151.18034
+"Newtown Station Kitchen Garden",garden,725,0,0,5.82,-33.89807,151.179957
+"Camdenville Park",park,24300,0,0,7.07,-33.90918,151.176352
+"Sydney City Farm",park,111800,0,0,6.94,-33.910007,151.18186
+"May Street Reserve",park,175,0,0,6.91,-33.909077,151.18008
+"Simpson Park",park,11500,0,0,6.44,-33.90948,151.1991
+"Brown Street Community Garden",garden,350,0,0,7.25,-33.910991,151.176421
+"East Lindfield Park",park,15550,0,0,10.05,-33.762781,151.193334
+"Karoo Avenue Walk",park,1825,0,0,9.5,-33.768389,151.189711
+"Pleasant Avenue Reserve",park,2525,0,0,9.58,-33.767968,151.188004
+"Dukes Green",park,5500,0,0,9.66,-33.767379,151.18752
+"Neill Place",nature_reserve,8700,0,0,9.38,-33.769441,151.190458
+"Carlyle Road Reserve",park,1625,0,0,9.38,-33.768992,151.19299
+"Follies Park",park,4675,0,0,8.99,-33.772963,151.190556
+"Little Digger Park",park,2875,0,0,8.45,-33.77903,151.185713
+"Hemsley Reserve",park,925,0,0,7.7,-33.784388,151.193218
+"Barcoo Reserve",park,2750,0,0,7.79,-33.783521,151.193471
+"Bancroft Park",park,11575,0,0,7.97,-33.784003,151.183812
+"Barambah Reserve",park,1425,0,0,7.59,-33.785324,151.193554
+"The Grass Area",park,925,0,0,8.08,-33.781633,151.18925
+"Vegetable Patch",garden,50,0,0,8.05,-33.782137,151.1882
+"Beauchamp Park",park,59025,0,0,7.18,-33.790834,151.186204
+"Mashman Park",park,1200,0,0,6.71,-33.793965,151.191171
+"Beauchamp Park Rose Garden",garden,700,0,0,7.22,-33.790695,151.185228
+"Bales Park",park,35925,0,0,6.23,-33.797922,151.193767
+"Currey Park",park,3225,0,0,6.41,-33.798849,151.184241
+"Marlow St Reserve",park,6850,0,0,5.53,-33.8047,151.192626
+"Mowbray Road Reserve",park,300,0,0,5.75,-33.80265,151.192745
+"Hub Community Garden",garden,200,0,0,6.4,-33.798912,151.184429
+"Artarmon Reserve",park,97650,0,0,4.96,-33.810404,151.191692
+"Artarmon Parklands Community Garden",park,7200,0,0,5.07,-33.809297,151.192051
+"Artarmon Park",park,11675,0,0,4.76,-33.812968,151.189915
+"Artarmon Village Green",park,1025,0,0,5.48,-33.808166,151.184045
+"Cleland Park",park,7650,0,0,4.97,-33.812022,151.187068
+"Barton Road Community Garden",garden,500,0,0,4.98,-33.812568,151.185555
+"Ronald Park",park,3625,0,0,4.29,-33.820663,151.183978
+"Ella Street Reserve",park,2025,0,0,4.14,-33.817682,151.193927
+"Smoothey Park",park,18025,0,0,3.07,-33.829249,151.192193
+"Holloway Park",park,8000,0,0,2.94,-33.833092,151.188797
+"Greendale Park",park,26025,0,0,3.08,-33.830422,151.190153
+"St Vincents Playground",park,825,0,0,3.6,-33.827343,151.185802
+"Henningham Playground",park,2550,0,0,3.82,-33.825812,151.184265
+"Bay View Park",recreation_ground,3250,0,0,3.24,-33.834091,151.183227
+"Oyster Cove Reserve",park,4325,0,0,2.3,-33.83757,151.193198
+"Propeller Park",park,6300,0,0,1.97,-33.856354,151.19003
+"Datchett Street Reserve",park,1650,0,0,1.83,-33.858484,151.192421
+"Origlass Park",park,2100,0,0,1.77,-33.856683,151.192362
+"Hoskins Street Reserve",park,900,0,0,1.79,-33.859516,151.193375
+"Ewenton Park",park,7875,0,0,2.04,-33.859026,151.190173
+"Stephen Street Playground",park,300,0,0,2.4,-33.859897,151.186412
+"Refinery Square",park,2875,0,0,2.52,-33.866975,151.189946
+"Scott Street Plaza Bank Area",park,125,0,0,2.32,-33.866896,151.19274
+"Jones Street Pocket Park",park,1175,0,0,2.59,-33.869228,151.191445
+"Millard Reserve",park,750,0,0,3.35,-33.878166,151.192122
+"Blackwattle Bay Park",park,26775,0,0,3.29,-33.872389,151.184624
+"Kirsova 3 Playground",park,600,0,0,3.77,-33.878289,151.184551
+"Sarah Peninton Reserve",park,925,0,0,3.55,-33.877804,151.187556
+"Ernest Pederson Reserve",park,1250,0,0,3.5,-33.87646,151.18636
+"Paradise Reserve",park,3025,0,0,2.67,-33.871627,151.193647
+"Cardigan and Darghan Street Reserve",park,1775,0,0,3.41,-33.877403,151.189411
+"Palmerston Steps Open Space",park,1000,0,0,3.56,-33.877455,151.186887
+"St Helen's Community Garden",garden,275,0,0,3.71,-33.878057,151.185208
+"Glebe Foreshore",park,2775,0,0,3.22,-33.874532,151.188416
+"Alice Lee Reserve",park,550,0,0,3.46,-33.876181,151.186757
+"William Carlton Gardens",park,1425,0,0,3.52,-33.876763,151.186587
+"Wentworth Park",park,62800,0,0,3.13,-33.875771,151.192013
+"Law Lawns",park,975,0,0,4.3,-33.887097,151.190197
+"Minogue Reserve",park,3325,0,0,3.83,-33.883246,151.192342
+"Dr HJ Foley Rest Park",park,5875,0,0,3.83,-33.880304,151.18657
+"The Square",recreation_ground,9275,0,0,4.48,-33.887583,151.187118
+"Lawn",park,825,0,0,4.42,-33.88777,151.188942
+"The Quadrangle",park,4550,0,0,4.24,-33.88584,151.188716
+"Seamer Street Reserve",park,300,0,0,4.16,-33.884021,151.186757
+"St James Park",park,3600,0,0,3.95,-33.880284,151.184335
+"John Street Reserve",park,1750,0,0,4,-33.880453,151.183715
+"Robyn Kemmis Reserve",park,1250,0,0,3.74,-33.882303,151.192313
+"Jean Cawley Reserve",park,175,0,0,3.81,-33.879711,151.185895
+"The Front Lawn",park,950,0,0,4.19,-33.885704,151.18962
+"Hollis Park",park,5950,0,0,5.22,-33.894575,151.185982
+"Michael Kelly Rest Area",park,275,0,0,5.25,-33.894283,151.184695
+"Jack Haynes Rest Area",park,425,0,0,5.32,-33.895173,151.184951
+"Burren Street Reserve",park,275,0,0,5.48,-33.89674,151.184957
+"Gadigal Green",park,1100,0,0,4.56,-33.890288,151.192059
+"Renwick Street Playground",park,400,0,0,5.59,-33.899885,151.191084
+"Flora and Knight Reserve",park,2200,0,0,6.32,-33.904345,151.183073
+"Dibbs Street Reserve",park,850,0,0,5.57,-33.899917,151.191721
+"Kirsova 2 Playground",park,425,0,0,5.96,-33.901376,151.184681
+"Harry Noble Reserve",park,11125,0,0,5.75,-33.901017,151.189683
+"Devine Street Reserve",park,125,0,0,6.44,-33.905508,151.183089
+"Kirsova 1 Playground",park,550,0,0,6.23,-33.904084,151.18475
+"Swanson Street Reserve",park,700,0,0,5.75,-33.899882,151.186062
+"Bridge Street Rest Area",park,125,0,0,5.79,-33.900152,151.185794
+"Les White Reserve",park,250,0,0,5.88,-33.902826,151.191725
+"Sydney Street Reserve",park,200,0,0,5.74,-33.900014,151.186907
+"Solander Park",park,4425,0,0,5.55,-33.899171,151.189691
+"Sydney Park",park,303475,0,0,6.91,-33.911142,151.186271
+"Alexandria Technology Park",park,325,0,0,6.46,-33.908378,151.192111
+"Hughes Avenue Reserve",park,4475,0,0,8,-33.923037,151.193979
+"Nancy Bird-Walton Reserve",park,150,0,0,8.27,-33.924127,151.186936
+"Dr Darragh Park",park,2950,0,0,8.13,-33.922419,151.185342
+"Linear Park",park,4100,0,0,7.92,-33.921789,151.191122
+"Meriton Park",park,1350,0,0,7.98,-33.921432,151.186856
+"Reverend Soo Park",park,300,0,0,7.98,-33.92092,151.184801
+"Standfield Park",park,1150,0,0,8.02,-33.922369,151.189669
+"Elphick Avenue Reserve",park,700,0,0,8.15,-33.92434,151.19337
+"Robey Street Reserve",park,1250,0,0,8.97,-33.931931,151.193823
+"Lionel Bowen Park",park,49875,0,0,8.38,-33.925881,151.190508
+"John Curtin Memorial Reserve",park,13175,0,0,8.9,-33.930754,151.190984
+"High Street Reserve",park,2775,0,0,8.79,-33.929242,151.187955
+"Coleman Reserve",park,1225,0,0,9.01,-33.930598,151.184872
+"Davidson Park Reserve",park,241600,0,0,9.63,-33.765842,151.201235
+"Kinkell Brae",park,700,0,0,8.2,-33.778863,151.200088
+"Allard Corner",park,525,0,0,8.44,-33.776336,151.204172
+"Malga Avenue",park,4375,0,0,8.61,-33.775237,151.19954
+"Roseville Chase Community Park",park,825,0,0,8.29,-33.778774,151.194551
+"Wright Reserve",park,6900,0,0,7.78,-33.783411,151.194519
+"The Willis Recreation and Sport Centre",recreation_ground,19100,0,0,7.33,-33.786563,151.201836
+"Broad Bent Reserve",park,875,0,0,7.67,-33.784477,151.194412
+"Scott Crescent Reserve",park,1600,0,0,7.84,-33.782581,151.196268
+"Morrell Reserve",park,700,0,0,7.45,-33.786557,151.194058
+"Muston Park",park,18700,0,0,7.16,-33.789014,151.194946
+"Chowne Place Reserve",park,2700,0,0,7.12,-33.788457,151.202565
+"Warrane Reserve",park,6200,0,0,7.1,-33.788722,151.201251
+"Cambridge Park",park,575,0,0,6.63,-33.793042,151.200737
+"Carlson Park",park,2050,0,0,6,-33.798755,151.201224
+"Bicentennial Reserve",recreation_ground,86225,0,0,4.47,-33.81241,151.203154
+"Sanders Park",park,5000,0,0,5.11,-33.80732,151.198538
+"Hallstrom Park",park,43750,0,0,4.53,-33.812228,151.200923
+"Henderson Park",park,1750,0,0,4.8,-33.810627,151.196584
+"Christie Street Reserve",park,1050,0,0,3.62,-33.822318,151.195082
+"Naremburn Park",park,33075,0,0,4.23,-33.816513,151.194681
+"Bongalong Street Community Garden",garden,150,0,0,3.94,-33.818333,151.197984
+"The Mater Gardens",garden,1275,0,0,2.44,-33.831283,151.202798
+"Harry Howard Reserve",park,8050,0,0,2.52,-33.832928,151.196478
+"Ernest Place",park,1425,0,0,3.07,-33.825651,151.201366
+"Newlands Park",park,8850,0,0,3.18,-33.826969,151.194432
+"Hume Street Park Expansion",park,975,0,0,3.17,-33.825021,151.200268
+"Cahill Playground",park,425,0,0,2.88,-33.826817,151.204718
+"Brennan Park",park,22500,0,0,2.28,-33.834566,151.198109
+"Lord Street Road Reserve",park,650,0,0,1.67,-33.838818,151.202487
+"Tye Park",park,225,0,0,1.67,-33.839324,151.201528
+"Gannura Reserve",park,250,0,0,1.54,-33.840683,151.201407
+"Ancrum Street Reserve",park,775,0,0,1.63,-33.839887,151.201111
+"Native Havens Garden",garden,25,0,0,1.83,-33.842538,151.194697
+"O'Briens Gardens",garden,350,0,0,1.25,-33.843494,151.202287
+"Dowling Street Road Reserve",park,350,0,0,0.89,-33.847491,151.202997
+"Mitchell Street Reserve",park,450,0,0,1.18,-33.843556,151.203367
+"Nottingham Street Reserve",garden,325,0,0,0.96,-33.845968,151.203643
+"Mil Mil Street Road Reserve",park,25,0,0,1.05,-33.845345,151.202958
+"Munro Succulent Garden",garden,75,0,0,1.3,-33.843937,151.200876
+"Johnston Street Reserve",park,450,0,0,1.7,-33.858664,151.194032
+"Pyrmont Bay Park",park,8200,0,0,2.18,-33.868223,151.196946
+"Union Plaza",park,1250,0,0,2.45,-33.869504,151.194195
+"Hickson Park",park,600,0,0,1.39,-33.862479,151.202051
+"Chinese Garden of Friendship",garden,7200,0,0,2.79,-33.876502,151.20249
+"Fig Lane Park",park,2475,0,0,2.95,-33.875655,151.195582
+"Tumbalong Park",park,8225,0,0,2.74,-33.875773,151.20175
+"Darling Quarter Village Green (North)",park,800,0,0,2.65,-33.875067,151.202015
+"Darling Quarter Village Green (South)",park,400,0,0,2.68,-33.8754,151.202425
+"Elizabeth Healey Reserve",park,500,0,0,2.56,-33.871351,151.195194
+"MacArthur Park",park,375,0,0,3.09,-33.878882,151.200819
+"The Crescent Garden",park,3300,0,0,2.31,-33.872084,151.203222
+"Quarry Green",park,2925,0,0,3.03,-33.87692,151.19667
+"Ada Place Reserve",park,250,0,0,2.91,-33.875787,151.19667
+"Quarry Lane Streetscape",park,200,0,0,3.03,-33.876643,151.19586
+"Mary Ann Street Park",park,4675,0,0,3.36,-33.880879,151.198636
+"Strickland Park",park,450,0,0,4.08,-33.887833,151.199665
+"Mountain Street Reserve",park,525,0,0,3.48,-33.881072,151.1959
+"Paints Lane Garden",park,50,0,0,4.05,-33.886755,151.196202
+"UTS Alumni Green",park,5200,0,0,3.57,-33.883264,151.20041
+"Daniels Street Reserve",park,150,0,0,3.94,-33.88597,151.197219
+"Chippendale Green",park,6700,0,0,3.81,-33.885453,151.200176
+"McKee Street Reserve",park,1750,0,0,3.42,-33.881104,151.19751
+"TJ Hickey Park",park,13800,0,0,4.94,-33.89616,151.201825
+"Vice Chancellor's Oval",park,22575,0,0,5.14,-33.896906,151.195947
+"Little Eveleigh Street Reserve",park,225,0,0,4.56,-33.891775,151.197176
+"Charles Kernan Reserve",park,1825,0,0,4.63,-33.891756,151.194505
+"Vine Street Playground",park,150,0,0,4.26,-33.888848,151.196837
+"Hugo Street Reserve",park,1150,0,0,4.31,-33.889711,151.198365
+"Redfern Community Centre Open Space",park,2075,0,0,4.41,-33.890593,151.198256
+"Daniel Dawson reserve",park,1800,0,0,4.92,-33.895388,151.198416
+"Reconciliation Park",park,1300,0,0,4.25,-33.890069,151.203202
+"Gibbons Street Reserve",park,5075,0,0,4.66,-33.893076,151.198708
+"Waterloo Green",park,6225,0,0,5.05,-33.897332,151.203278
+"The Entry Garden",park,2325,0,0,4.73,-33.893431,151.197421
+"Cultural Landscape Garden",park,1250,0,0,4.88,-33.894776,151.197265
+"Jack Floyd Reserve",nature_reserve,350,0,0,4.59,-33.892763,151.200485
+"Douglas St Peoples Playground",park,525,0,0,4.77,-33.894954,151.204131
+"Yellomundee Park",park,725,0,0,4.42,-33.890619,151.197649
+"Charlie's Garden",garden,75,0,0,4.65,-33.891902,151.194498
+"Shepherd Street Reserve",park,100,0,0,4.41,-33.889675,151.194645
+"Vine Street Reserve",park,125,0,0,4.27,-33.888989,151.197043
+"Alexandria Park",park,54550,0,0,5.43,-33.899965,151.197522
+"Alexandria Park Tennis Courts",recreation_ground,1925,0,0,5.49,-33.90038,151.196607
+"Jack Shuttleworth Reserve",park,2350,0,0,5.44,-33.899316,151.194268
+"McEvoy Street Pocket Park",park,1325,0,0,5.5,-33.90125,151.201496
+"Mitchell Road Reserve",park,100,0,0,5.46,-33.89962,151.194513
+"McConville Reserve",park,2625,0,0,6.36,-33.90891,151.199955
+"Perry Park",park,15625,0,0,6.35,-33.908254,151.196312
+"Janet Beirne Reserve",park,1300,0,0,6.93,-33.914098,151.200282
+"Beaconsfield Park",park,4825,0,0,6.6,-33.911065,151.199683
+"Turruwul Park",park,22400,0,0,7.5,-33.919678,151.204301
+"Tarakan Reserve",park,1175,0,0,7.56,-33.92024,151.204708
+"Lever Reserve",park,4225,0,0,7.97,-33.923181,151.196837
+"Lauriston Park",park,2025,0,0,8.21,-33.925502,151.198035
+"Mascot Memorial Park",park,17200,0,0,8.29,-33.925755,151.194548
+"L'Estrange Park",park,26600,0,0,8.84,-33.931552,151.200926
+"Glenn McEnally Reserve",park,275,0,0,8.98,-33.932696,151.199724
+"Sparks Street Reserve",park,2625,0,0,9.1,-33.933828,151.200622
+"Jos Wiggins Park",park,1025,0,0,8.28,-33.926505,151.201062
+"Booralee Park",park,55725,0,0,9.88,-33.940898,151.200557
+"Todd Reserve",park,5375,0,0,9.23,-33.934885,151.19865
+"Dransfield Avenue Reserve",park,675,0,0,9.32,-33.935772,151.199375
+"McBurney Avenue Reservce",park,1250,0,0,9.46,-33.936525,151.194791
+"Beckenham Reserve",park,1450,0,0,9.28,-33.934852,151.194767
+"Casuarina Reserve",park,975,0,0,9.91,-33.762913,151.212601
+"Calca Reserve",park,1400,0,0,9.3,-33.768417,151.213704
+"Keegan Reserve",park,4075,0,0,9.42,-33.767395,151.214004
+"Ryrie Reserve",park,2025,0,0,9.9,-33.763145,151.205135
+"Cashel Cresent Reserve",park,14850,0,0,9.68,-33.765066,151.206143
+"Echo Point Park",park,14325,0,0,8.34,-33.777105,151.206669
+"Denawen Park",park,625,0,0,7.34,-33.786145,151.21321
+"H.D. Robb Reserve",nature_reserve,100700,0,0,7.7,-33.782887,151.212207
+"Castle Cove Park",park,18650,0,0,7.86,-33.781572,151.205535
+"Willoughby Park",park,38025,0,0,6.22,-33.796334,151.206487
+"St Aloysius Oval",park,19075,0,0,6.5,-33.793712,151.206813
+"North Arm Reserve",nature_reserve,192500,0,0,6.94,-33.789734,151.213032
+"Warners Park",park,9550,0,0,5.14,-33.805953,151.211033
+"Butt Park",park,3375,0,0,5.92,-33.798917,151.209351
+"Flat Rock Gully",nature_reserve,126100,0,0,4.29,-33.8137,151.207294
+"Northbridge Tennis Club",recreation_ground,2500,0,0,4.87,-33.808424,151.214504
+"St Thomas Rest Park",park,34125,0,0,3.18,-33.823785,151.206345
+"Fred Hutley Reserve",park,5675,0,0,3.64,-33.819677,151.206329
+"Four Figs Park",park,600,0,0,3.51,-33.820715,151.208269
+"Colin Street Road Reserve",park,400,0,0,3.69,-33.819095,151.213639
+"Anzac Park",park,12475,0,0,2.82,-33.826884,151.212168
+"Ted Mack Civic Park",park,16050,0,0,2.08,-33.833715,151.207193
+"Rose Avenue Reserve",park,975,0,0,2.24,-33.832186,151.213376
+"Ridge Street Tennis Centre",recreation_ground,2075,0,0,2.17,-33.832953,151.206651
+"Anzac Park Community Garden",garden,750,0,0,2.82,-33.826828,151.212119
+"Warringa Park",park,4475,0,0,1.62,-33.83787,151.213394
+"Alfred Street North Park",park,2550,0,0,1.22,-33.84132,151.211683
+"Margaret Street Road Reserve",park,950,0,0,1.31,-33.840789,151.213929
+"Middlemiss Reserve",park,225,0,0,1.06,-33.84272,151.209948
+"Doris Street Reserve",park,500,0,0,1.42,-33.839652,151.213452
+"Neutral Street Road Reserve",park,225,0,0,1.53,-33.838552,151.212418
+"Wrixton Park",park,675,0,0,0.87,-33.845683,151.215792
+"Milson Community Garden",garden,250,0,0,0.98,-33.844074,151.214804
+"Trinity Avenue Playground",park,250,0,0,0.75,-33.857967,151.206405
+"King George V Memorial Park",park,1000,0,0,0.76,-33.858446,151.207205
+"Bushell Place",park,200,0,0,0.63,-33.857757,151.209058
+"Lang Park",park,2650,0,0,1.34,-33.863645,151.205902
+"Wynyard Park",park,6675,0,0,1.62,-33.866355,151.206153
+"Pioneer Memorial Garden",garden,625,0,0,1.44,-33.865001,151.213887
+"Trial Garden",garden,3250,0,0,1.34,-33.864006,151.214227
+"Speaker's Garden",garden,75,0,0,1.65,-33.867034,151.212714
+"Sylvia Chase Square",park,13350,0,0,2.25,-33.872277,151.214427
+"Hyde Park",park,155500,0,0,2.19,-33.872,151.211364
+"Hyde Park South",park,149750,0,0,2.59,-33.875608,151.210887
+"Harmony Park",park,10650,0,0,3.04,-33.879674,151.212088
+"Cook Park",park,9175,0,0,2.35,-33.873219,151.214087
+"Cook and Phillip Park",park,1800,0,0,2.28,-33.872492,151.215314
+"Prince Alfred Park",park,37700,0,0,3.92,-33.88741,151.205857
+"Frog Hollow Reserve",park,2375,0,0,3.41,-33.88295,151.212694
+"Belmore Park",park,20450,0,0,3.22,-33.881122,151.207449
+"Ward Park",park,13300,0,0,4.04,-33.888671,151.211796
+"James Hilder Reserve",park,1525,0,0,3.16,-33.880664,151.212575
+"Shannon Reserve",park,3325,0,0,0.95,-33.859537,151.216118
+"Reservoir Street Reserve",park,800,0,0,3.21,-33.881161,151.211469
+"Fred Miller Park",park,1550,0,0,3.84,-33.886606,151.215849
+"Tudor Street Reserve",park,225,0,0,3.92,-33.887494,151.213325
+"Cooper Street Reserve",park,1050,0,0,3.82,-33.886691,151.211949
+"Adelaide Street Reserve",park,225,0,0,3.86,-33.887038,151.211747
+"Barlow Street Forest",garden,125,0,0,3.22,-33.880894,151.205208
+"Foveaux Street Reserve",park,300,0,0,3.67,-33.88512,151.215387
+"Redfern Park",park,44250,0,0,4.73,-33.894717,151.205938
+"Edmund Resch Reserve",park,7025,0,0,4.87,-33.896039,151.214469
+"Chelsea Street Park",park,925,0,0,4.54,-33.89307,151.214797
+"Marriott Street Reserve",park,2100,0,0,4.53,-33.893099,151.211606
+"Great Buckingham Street Reserve",park,150,0,0,4.24,-33.890371,151.206904
+"Edgely Street Reserve",park,850,0,0,4.16,-33.889661,151.214297
+"Hansom Cab Place",park,450,0,0,4.59,-33.893684,151.210811
+"Crystal Park",park,1550,0,0,5.15,-33.898645,151.212584
+"Corning Park",park,2025,0,0,5.2,-33.898969,151.214809
+"Joynton Park",park,12425,0,0,5.96,-33.90595,151.211075
+"Tote Park",park,3200,0,0,5.81,-33.904605,151.209983
+"Crown Park",park,4225,0,0,5.16,-33.898747,151.213435
+"The Rope Walk",park,5175,0,0,5.51,-33.901918,151.210635
+"Tobruk Reserve",park,625,0,0,5.19,-33.89887,151.206211
+"Wulaba Park",park,3600,0,0,5.6,-33.902706,151.213757
+"Mary O'Brien Reserve",park,7175,0,0,5.9,-33.905409,151.20795
+"Kensington Reserve",park,2125,0,0,5.29,-33.899914,151.207346
+"Short Street Reserve",park,1375,0,0,5.62,-33.902839,151.206762
+"Dyuralya Square",park,2375,0,0,5.47,-33.901525,151.213286
+"Tilford Street Reserve",park,200,0,0,5.93,-33.905602,151.207072
+"The Green",park,375,0,0,6.02,-33.906333,151.205468
+"Henry James Deacon Reserve",park,200,0,0,5.2,-33.899109,151.207909
+"Green Square Growers",garden,25,0,0,5.96,-33.906023,151.211196
+"Gadigal Avenue Reserve",park,1375,0,0,5.28,-33.89977,151.213408
+"Watchful Harry Square",park,500,0,0,5.27,-33.899668,151.214926
+"Nuffield Park",park,4925,0,0,6.14,-33.90757,151.211116
+"Sweetacres Park",park,4875,0,0,6.76,-33.913004,151.205102
+"Meriton",park,550,0,0,6.13,-33.907478,151.213068
+"Serviced Apartments Park",park,1500,0,0,6.2,-33.908122,151.212581
+"Buming Park",park,725,0,0,6.09,-33.907171,151.210109
+"Matron Ruby Grant Park",park,825,0,0,6.34,-33.909288,151.206213
+"Biyanbing Park",park,875,0,0,6.19,-33.908098,151.209614
+"The Drying Green",park,7200,0,0,6.18,-33.907811,151.205402
+"Garraway Park",park,3025,0,0,6.74,-33.913036,151.210652
+"Butterscotch Park",park,1475,0,0,6.87,-33.914162,151.207004
+"Woolwash Park",park,2950,0,0,6.1,-33.907212,151.208025
+"Honeykiss Park",park,1225,0,0,6.69,-33.912493,151.206949
+"Southern Cross Drive Reserve",park,11550,0,0,7.79,-33.922515,151.211987
+"Bridget Tight Reserve",park,4775,0,0,7.98,-33.924195,151.209637
+"Kimberley Reserve",park,11000,0,0,5.42,-33.89667,151.235077
+"Bannerman Crescent Reserve",park,3650,0,0,7.46,-33.919492,151.21081
+"Jack Mundey Reserve",park,18200,0,0,8.08,-33.925067,151.210023
+"Crete Reserve",park,3925,0,0,7.54,-33.92008,151.205698
+"Elalamein Park",park,1900,0,0,7.59,-33.920587,151.206653
+"Edmund Thornton Reserve",park,1475,0,0,7.92,-33.923658,151.208089
+"Vernon Avenue Reserve",park,1900,0,0,8.63,-33.930074,151.212313
+"Jerome Dowling Reserve",park,1075,0,0,8.26,-33.926682,151.212185
+"Leon Lachal Reserve",park,800,0,0,8.21,-33.926179,151.207311
+"Griffiths Reserve",park,325,0,0,8.52,-33.928989,151.206055
+"Dalley Avenue Reserve",park,1625,0,0,10,-33.942289,151.215841
+"Cook Street Reserve",park,5400,0,0,9.66,-33.765417,151.219002
+"Killarney Heights Oval",recreation_ground,27575,0,0,8.79,-33.77321,151.216949
+"Ballina Reserve",park,675,0,0,8.29,-33.777888,151.219561
+"Flat Rock Beach",beach,1925,0,0,7.83,-33.782734,151.225295
+"Haven Amphitheatre",park,700,0,0,5.72,-33.801604,151.222546
+"Castlecrag Northern Escarpment",nature_reserve,106475,0,0,5.98,-33.798679,151.218045
+"Primrose Park",park,42575,0,0,3.5,-33.822749,151.224088
+"Tunks Park",park,37200,0,0,3.86,-33.817936,151.217547
+"Green Park",park,25250,0,0,1.5,-33.840265,151.218197
+"Mortlock Reserve",park,9050,0,0,3.82,-33.818498,151.218694
+"Brightmore Reserve",park,34850,0,0,3.47,-33.823432,151.225364
+"Weaver Park",park,2400,0,0,2.82,-33.830711,151.226771
+"Grasmere Childrens Playground",park,1825,0,0,3,-33.827232,151.222853
+"Fahl Garden",garden,475,0,0,2.86,-33.829402,151.2249
+"Oberon Park",park,1775,0,0,1.21,-33.842459,151.216332
+"Harriette Street Road Reserve",park,225,0,0,1.85,-33.838262,151.221656
+"Secret Cove",beach,175,0,0,1.36,-33.841658,151.218099
+"Colindia Reserve",park,675,0,0,0.93,-33.847687,151.219114
+"Wirra Birra Park",park,1800,0,0,1.15,-33.843712,151.217702
+"Arthur McElhone Reserve",park,4025,0,0,2.45,-33.86978,151.226735
+"St Neots Reserve",park,250,0,0,2.16,-33.867425,151.225254
+"Art Garden",garden,3000,0,0,1.92,-33.868432,151.218087
+"Kings Cross Community Garden",park,3725,0,0,2.74,-33.873182,151.226373
+"O'Brien Lane Reserve",park,675,0,0,2.74,-33.876309,151.217454
+"Denis Winston Place",park,1125,0,0,2.41,-33.872425,151.220453
+"Forbes Street Reserve",grass,5950,0,0,2.25,-33.871001,151.21992
+"Garden of Reflection",garden,25,0,0,3.1,-33.878713,151.221563
+"Bourke Street Community Garden",park,3225,0,0,2.27,-33.871739,151.218353
+"Wallamulla Park",park,800,0,0,2.44,-33.873024,151.219325
+"Womerah Gardens",park,775,0,0,3.1,-33.876822,151.226577
+"Ronald Shores Park",park,1100,0,0,2.97,-33.876323,151.2247
+"Arthur Reserve",park,700,0,0,3.06,-33.87679,151.225754
+"Surrey Street Playground",park,200,0,0,3,-33.877324,151.223008
+"Nimrod Street Rest Area",park,75,0,0,2.94,-33.876937,151.222242
+"Frances Newton Reserve Community Garden",park,250,0,0,2.82,-33.877164,151.216873
+"Woolloomooloo Permaculture Community Garden",garden,350,0,0,2.35,-33.871541,151.221227
+"Albert Sloss Reserve",park,675,0,0,2.92,-33.878161,151.216078
+"Rosebank Park",park,525,0,0,2.77,-33.875954,151.220287
+"Barcom Avenue Park",park,1075,0,0,3.34,-33.881162,151.220755
+"Comber Street Reserve",park,50,0,0,3.44,-33.881901,151.221459
+"Lacrozia Playground",park,775,0,0,3.3,-33.880524,151.221841
+"Rose Terrace Park",park,200,0,0,3.44,-33.882422,151.21925
+"Napier Street Open Space",park,400,0,0,3.57,-33.883439,151.22043
+"Wimbo Park",park,2500,0,0,4.22,-33.890003,151.216544
+"Chelsea Street Streetscape",park,200,0,0,4.56,-33.893103,151.216365
+"Raleigh Park",park,10375,0,0,5.96,-33.905711,151.217639
+"Wills Reserve",park,5475,0,0,6.24,-33.907988,151.21951
+"Kokoda Memorial Park",park,4400,0,0,6.29,-33.907687,151.224835
+"Kensington Park",park,55225,0,0,7.63,-33.920392,151.222302
+"Fitzpatrick Park",park,1225,0,0,7.27,-33.917297,151.220102
+"Kensington Rotary Reserve",park,2200,0,0,8.13,-33.925086,151.220907
+"Haig Park",park,3925,0,0,8.51,-33.927907,151.226279
+"Astrolabe Park",park,89025,0,0,8.6,-33.929214,151.221911
+"Jellicoe Park",park,44375,0,0,9.64,-33.938196,151.226145
+"Chant Reserve",park,6150,0,0,9.34,-33.935437,151.226444
+"Burrabru Reserve",park,2200,0,0,6.44,-33.796406,151.229592
+"H.C. Press Park",nature_reserve,38950,0,0,7.04,-33.790639,151.229017
+"Clive Park Beach",beach,600,0,0,5.46,-33.80602,151.231064
+"Fig Tree Point",park,2450,0,0,4.72,-33.81357,151.231814
+"Elizabeth Park",park,2150,0,0,4.82,-33.811874,151.229914
+"Brothers Memorial Park",park,1850,0,0,3.85,-33.821547,151.230091
+"Countess Park",park,3325,0,0,4.26,-33.81995,151.235654
+"Joels Reserve",park,4425,0,0,4.47,-33.816872,151.233725
+"Tobruk Avenue Lookout",park,150,0,0,3.89,-33.820288,151.227908
+"Le Gay Brereton Park",park,600,0,0,4.5,-33.816477,151.233649
+"Lloyd Avenue Reserve",park,375,0,0,3.79,-33.821185,151.227597
+"Cartref Park",park,650,0,0,2.9,-33.832503,151.231209
+"Winnie Street Laneway Reserve",park,75,0,0,3.08,-33.828308,151.227559
+"Harnett Park",park,14475,0,0,2.41,-33.837574,151.229826
+"Reid Park",park,41525,0,0,2.81,-33.835144,151.233028
+"Reginald Street Park",park,975,0,0,2.7,-33.83406,151.230113
+"Corner Beach",beach,1225,0,0,2.33,-33.837996,151.22919
+"Sirius Park",park,23175,0,0,2.76,-33.840245,151.236795
+"Rushcutters Bay Park",park,92050,0,0,3.09,-33.874664,151.230597
+"Waratah Street Reserve",park,1950,0,0,3,-33.874963,151.22837
+"White City",recreation_ground,29000,0,0,3.45,-33.878201,151.231276
+"John Armstrong Reserve",garden,950,0,0,2.64,-33.871604,151.227367
+"Weigall Sports Ground",recreation_ground,33200,0,0,3.36,-33.877852,151.230108
+"Regent Street Reserve",park,850,0,0,4.09,-33.886052,151.228336
+"Gugara Park",park,2525,0,0,3.45,-33.880221,151.226954
+"Pat Thompson Park",park,2700,0,0,4.53,-33.886274,151.237751
+"Strong Memorial Reserve",park,1300,0,0,4.35,-33.887774,151.230528
+"Windsor Street Reserve",park,275,0,0,4.15,-33.884739,151.233006
+"Stewart Street Pocket Park",park,600,0,0,4.28,-33.887999,151.228134
+"Hall’s Reserve",park,150,0,0,4.59,-33.888142,151.235388
+"Neild Avenue Maze",park,350,0,0,3.41,-33.879779,151.227124
+"Holdsworth Communal Garden",garden,75,0,0,4.53,-33.886372,151.23755
+"Maura Fay Square",recreation_ground,1550,0,0,4.68,-33.892121,151.227401
+"The Rose Garden",garden,2850,0,0,5.47,-33.898128,151.232354
+"The Column Garden",garden,5650,0,0,5.58,-33.899138,151.232693
+"Writtle Park",park,4550,0,0,7.31,-33.914592,151.236422
+"Library Lawn",park,1800,0,0,7.46,-33.916773,151.233504
+"Scientia Lawn",park,950,0,0,7.56,-33.917855,151.232852
+"Merilyn Sleigh Lawn",park,600,0,0,7.45,-33.917523,151.229617
+"Quadrangle Rest Area",park,750,0,0,7.43,-33.917252,151.230198
+"John Lions Garden",park,900,0,0,7.59,-33.918584,151.231077
+"Naked Lady Lawn",park,875,0,0,7.56,-33.91834,151.230522
+"Helen Maguire Lawn",park,3075,0,0,7.43,-33.916975,151.231214
+"Michael Birt Gardens",park,350,0,0,7.46,-33.916539,151.234528
+"Alumni Park",park,8775,0,0,7.3,-33.916243,151.229338
+"Eleanora Kopalinsky Lawn",park,1450,0,0,7.57,-33.918242,151.23162
+"Simeon Pearce Park",park,450,0,0,8.12,-33.922308,151.236285
+"Paine Reserve",park,26500,0,0,8.29,-33.92406,151.235468
+"Inglis Park",park,5200,0,0,8.14,-33.922046,151.237798
+"The Village Green",recreation_ground,18575,0,0,7.48,-33.918119,151.227888
+"Dacey Gardens",park,8800,0,0,8.27,-33.925486,151.227448
+"Firmstone Reserve",dog_park,3425,0,0,9.54,-33.93703,151.228342
+"Snape Park",park,61125,0,0,9.44,-33.934929,151.234706
+"Snape Park Playground",park,375,0,0,9.47,-33.935651,151.232496
+"Manly Warringah War Memorial State Park",nature_reserve,577800,0,0,9.14,-33.774572,151.243466
+"Woolgoolga Reserve",park,7075,0,0,8.15,-33.785086,151.246295
+"Baringa Bush Community Garden",park,43250,0,0,7.63,-33.789617,151.244855
+"Ellery Park",park,600,0,0,6.31,-33.803517,151.245873
+"Spit East Reserve",park,1225,0,0,6.26,-33.804359,151.246413
+"Ellerys Punt Reserve",park,6600,0,0,6.56,-33.801511,151.247071
+"Sangrado Reserve",park,17250,0,0,6.55,-33.798561,151.240188
+"Rosherville Lighthouse Reserve",park,1375,0,0,5.56,-33.812172,151.246725
+"Rosherville Reserve",park,29275,0,0,5.4,-33.814677,151.247757
+"Chinamans Beach",beach,4875,0,0,5.44,-33.814596,151.248378
+"Quakers Hat Park",park,3225,0,0,5.07,-33.813945,151.240472
+"Spit West Reserve",park,42350,0,0,5.79,-33.808591,151.244959
+"Bay Street Reserve;Stan McCabe Park",park,12825,0,0,4.72,-33.817285,151.239821
+"Moore Park Aviary",garden,75,0,0,2.94,-33.844401,151.240989
+"Steyne Park",park,21975,0,0,3.69,-33.873252,151.241556
+"Guilfoyle Park",park,2625,0,0,3.85,-33.876174,151.240881
+"Double Bay Beach",beach,3475,0,0,3.92,-33.873828,151.244229
+"Foster Park",park,4225,0,0,4.16,-33.87477,151.246595
+"Horbury Hunt Place",park,300,0,0,4.18,-33.872846,151.248577
+"Harbourview Park",park,8575,0,0,5.25,-33.88838,151.247421
+"Gaden Reserve",park,1200,0,0,4.94,-33.887537,151.243278
+"Epping Reserve",park,575,0,0,4.77,-33.883123,151.246574
+"Raoul Wallenberg Garden",park,300,0,0,4.94,-33.887376,151.243524
+"Euroka Reserve",park,425,0,0,4.27,-33.88299,151.238429
+"Saber St Reserve",park,700,0,0,5.41,-33.890214,151.247414
+"Waverley Community Garden",park,5325,0,0,5.65,-33.893643,151.246261
+"Nelson Street Garden",garden,75,0,0,5.09,-33.889507,151.242803
+"St James Reserve",park,2125,0,0,5.31,-33.892053,151.242667
+"Queens Park",park,148350,0,0,6.3,-33.901009,151.245647
+"Figtree Avenue Closure",park,675,0,0,6.87,-33.905956,151.247713
+"Govett Reserve",park,525,0,0,6.35,-33.904177,151.239707
+"Alison Park",park,15400,0,0,7.14,-33.911635,151.240501
+"Fred Hollows Reserve",nature_reserve,20100,0,0,7.46,-33.911909,151.247955
+"Frank Doyle Park",park,2050,0,0,6.84,-33.90823,151.241816
+"Waratah Avenue Plaza",park,700,0,0,7.41,-33.914488,151.239835
+"High Cross Park",park,2425,0,0,7.8,-33.917749,151.241485
+"Bangor Park",park,16175,0,0,8.84,-33.925838,151.247475
+"Randwick Environment Park",park,79050,0,0,9.49,-33.932134,151.247393
+"Munda Street Reserve",park,11925,0,0,9.32,-33.9306,151.246951
+"Benvenue Reserve",park,1425,0,0,9.46,-33.934121,151.239184
+"Quarry Reserve",park,20900,0,0,7.19,-33.906187,151.253809
+"Walter Williamson Park",park,4350,0,0,9.95,-33.93731,151.244856
+"Canea Reserve",park,1950,0,0,10.58,-33.762885,151.25057
+"Cootamundra Drive Reserve",park,1425,0,0,10.1,-33.768244,151.252643
+"Allambie Heights Public Hall",park,825,0,0,10.36,-33.76597,151.25357
+"Gilai Reserve",park,500,0,0,9.76,-33.773125,151.256906
+"Wandella Reserve",park,5575,0,0,9.61,-33.775132,151.257945
+"Maroa Reserve",park,2325,0,0,9.4,-33.777081,151.257503
+"Woodbine Reserve",park,475,0,0,8.22,-33.787635,151.254089
+"Condover Street Reserve",park,12900,0,0,8.56,-33.785714,151.257466
+"Clontarf Beach",beach,575,0,0,6.69,-33.802986,151.252385
+"Clontarf Reserve",park,20325,0,0,6.31,-33.807104,151.252206
+"Castle Rock Beach",beach,575,0,0,6.35,-33.811639,151.259069
+"Hunter Park",park,18550,0,0,5.56,-33.871796,151.266061
+"Wyargine Reserve",park,9775,0,0,5.34,-33.819332,151.25284
+"Leahy Park",park,9925,0,0,5.02,-33.821803,151.25076
+"Balmoral Beach",beach,26550,0,0,5.02,-33.822534,151.251569
+"Lawry Plunkett Reserve",park,34975,0,0,4.59,-33.828836,151.25154
+"Balmoral Park",park,84225,0,0,4.74,-33.828227,151.25311
+"Balmoral Oval",recreation_ground,28650,0,0,4.72,-33.829931,151.254139
+"Headland Park",park,62625,0,0,4.98,-33.831423,151.258416
+"Clifton Gardens Reserve",park,27975,0,0,4.12,-33.838957,151.252303
+"Lady Martins Beach",beach,2575,0,0,4.2,-33.864955,151.25344
+"Rose Bay Park",park,9925,0,0,4.39,-33.869563,151.253362
+"Bellamy Beach",beach,2675,0,0,4.41,-33.869488,151.253587
+"Bungaree Reserve",garden,700,0,0,4.44,-33.870624,151.253306
+"Bradley Avenue Reserve",park,1475,0,0,5.72,-33.884402,151.259006
+"Thornton Reserve",park,2100,0,0,5.38,-33.879675,151.258633
+"Cooper Park Community Garden",garden,775,0,0,5.41,-33.885846,151.253086
+"Fingleton Reserve",park,2150,0,0,5.95,-33.891961,151.253904
+"Lower Recreation Area",recreation_ground,4450,0,0,6.63,-33.897724,151.257241
+"Braidwood Recreation Area",recreation_ground,1650,0,0,6.56,-33.897201,151.2567
+"Memorial Gardens",garden,7475,0,0,6.3,-33.893537,151.257475
+"Varna Park",park,27650,0,0,7.39,-33.906796,151.256553
+"Bieler Park",park,4025,0,0,7.1,-33.906844,151.250762
+"Waterford Garden",recreation_ground,350,0,0,6.84,-33.899939,151.257507
+"Gibson Street Reserve",park,1300,0,0,7.03,-33.901888,151.257969
+"Marlborough Reserve",park,3100,0,0,6.92,-33.899511,151.259516
+"Coogee Beach",beach,32650,0,0,8.75,-33.920476,151.258169
+"Coogee Oval",recreation_ground,16025,0,0,8.55,-33.91936,151.25616
+"Grant Reserve",park,21975,0,0,9.11,-33.924094,151.258355
+"North Goldstein Reserve",park,19200,0,0,8.67,-33.919916,151.257618
+"Alby Smith Memorial Reserve",park,3100,0,0,8.13,-33.917673,151.250303
+"Dick Reserve",recreation_ground,12325,0,0,8.3,-33.91795,151.253718
+"Leete Park",park,2275,0,0,8.66,-33.92342,151.249077
+"Baker Park",park,11400,0,0,8.56,-33.922414,151.249248
+"Bardon Park",park,12200,0,0,8.17,-33.916754,151.253315
+"South Goldstein Reserve",park,10325,0,0,8.86,-33.922053,151.257188
+"Ernest Collins Reserve",nature_reserve,700,0,0,8.86,-33.92527,151.249515
+"Gollan Park",park,7950,0,0,9.97,-33.934272,151.254911
+"Neptune Park",park,4675,0,0,9.36,-33.926481,151.258795
+"Elphinstone Road Reserve",park,1800,0,0,9.32,-33.929081,151.251609
+"Popplewell Park",park,7700,0,0,10.1,-33.934656,151.257216
+"Emily McCarthy Park",park,5725,0,0,9.46,-33.929685,151.253624
+"Latham Park",park,62650,0,0,9.96,-33.935457,151.251242
+"Ryan Avenue Reserve",park,525,0,0,10.36,-33.939391,151.250911
+"Fowler Reserve",park,2150,0,0,10.32,-33.937536,151.255306
+"Green Street Park",park,2875,0,0,11.19,-33.763088,151.267129
+"David Thomas Playing Fields",park,34475,0,0,9.46,-33.778773,151.262511
+"Ankali Place Reserve",park,1150,0,0,10.62,-33.770356,151.270182
+"Miller Reserve",park,32000,0,0,9.56,-33.779797,151.26657
+"King Reserve South",park,6300,0,0,9.09,-33.783106,151.26341
+"King Reserve",park,3825,0,0,9.21,-33.782026,151.26369
+"Manly West Park",park,13950,0,0,8.89,-33.788573,151.269024
+"Forty Baskets Beach",beach,2225,0,0,7.71,-33.80361,151.270196
+"North Harbour Reserve",park,24750,0,0,7.79,-33.798496,151.264781
+"Dirty Haul Beach",beach,450,0,0,8.05,-33.797794,151.268265
+"Gledhill Reserve",park,2925,0,0,7.72,-33.803319,151.269984
+"Brimebecon Park",park,9825,0,0,7.45,-33.799489,151.260452
+"Nanbaree Reserve",park,6325,0,0,7.39,-33.802787,151.264229
+"Bareena Park",park,10200,0,0,6.95,-33.806212,151.261656
+"Cobblers Beach",beach,2225,0,0,5.66,-33.825916,151.263046
+"Obelisk Beach",beach,1500,0,0,5.28,-33.829791,151.260932
+"Middle Head Oval",recreation_ground,105725,0,0,5.49,-33.827539,151.262039
+"Lyne Park",park,50550,0,0,5.3,-33.871522,151.263144
+"Tingira Memorial Park",park,2500,0,0,5.57,-33.871123,151.266519
+"Woollahra Park",park,27725,0,0,5.6,-33.876184,151.264006
+"Pannerong Reserve",park,925,0,0,5.84,-33.871171,151.269568
+"Bellevue Park",park,14625,0,0,6.02,-33.887008,151.260618
+"Barracluff Park",park,10850,0,0,6.47,-33.883791,151.269537
+"Beach Road Reserve",park,825,0,0,6.44,-33.884084,151.268954
+"Dickson Park",park,11750,0,0,6.54,-33.89069,151.264299
+"Thomas Hogan Reserve",park,12125,0,0,6.33,-33.889075,151.263007
+"MacPherson Park",park,4175,0,0,7.52,-33.906064,151.260148
+"Tamarama Park",park,31675,0,0,7.45,-33.898952,151.268579
+"Bronte Park",park,95800,0,0,7.69,-33.903316,151.266916
+"Hewlett St Reserve",park,600,0,0,7.48,-33.901105,151.26644
+"Dickson Street Reserve",park,675,0,0,7.15,-33.901705,151.260178
+"Bronte Beach",beach,15100,0,0,7.82,-33.903578,151.268583
+"Clovelly Beach",beach,5275,0,0,8.51,-33.913448,151.266238
+"Bundock Park",park,16675,0,0,8.55,-33.91364,151.266576
+"Burnie Park",park,5075,0,0,7.88,-33.910246,151.259967
+"South Bronte Reserve",park,6925,0,0,8.17,-33.907306,151.269363
+"Burrows Park off-leash area",dog_park,6500,0,0,8.77,-33.914059,151.269814
+"Dunningham Park",park,43775,0,0,8.71,-33.91856,151.261112
+"Trenerry Reserve",park,30700,0,0,9.57,-33.927894,151.260362
+"Jack Vanny Reserve",park,27075,0,0,11.12,-33.941865,151.264672
+"Nolan Reserve",park,95175,0,0,10.08,-33.777518,151.272606
+"Keirle Park",park,54525,0,0,9.83,-33.784957,151.279819
+"Hinkler Park",park,16550,0,0,10.04,-33.783879,151.281809
+"Passmore Reserve",park,39350,0,0,9.81,-33.779856,151.271506
+"Mill Park",park,900,0,0,10.01,-33.782681,151.279656
+"Manly Vale - Calabria Bowling Sports and Social Club",recreation_ground,6200,0,0,9.77,-33.781165,151.273106
+"Palomar Reserve",park,750,0,0,10.24,-33.780251,151.279934
+"Fairway Reserve",park,1750,0,0,9.31,-33.78727,151.274343
+"Ivanhoe Park Botanical Garden",park,10675,0,0,9.08,-33.795474,151.281386
+"Weerona Park",park,4250,0,0,8.77,-33.792393,151.272537
+"Fairlight Beach",beach,1700,0,0,8.32,-33.799932,151.275042
+"Delwood Beach",beach,1275,0,0,8.56,-33.79949,151.278215
+"North Harbour Aquatic Reserve",nature_reserve,3900,0,0,7.52,-33.809694,151.274006
+"Camp Cove Reserve",park,2250,0,0,6.51,-33.840616,151.279694
+"Marine Biological Station Park",park,1075,0,0,6.4,-33.840793,151.278415
+"Kutti Beach",beach,950,0,0,6.36,-33.847204,151.279151
+"Beach Paddock",park,19150,0,0,5.81,-33.853152,151.273446
+"Vaucluse House",park,76975,0,0,5.83,-33.855907,151.273499
+"Diamond Bay Reserve",park,17775,0,0,6.69,-33.86218,151.281997
+"Wairoa Reserve",park,1175,0,0,7.41,-33.886714,151.279259
+"Gilgandra Reserve",park,800,0,0,6.61,-33.882654,151.272084
+"Bondi Park",park,31125,0,0,7.42,-33.890391,151.27658
+"Boondi Reserve",park,1525,0,0,7.46,-33.895347,151.272586
+"Marks Park",park,14375,0,0,7.88,-33.898612,151.275188
+"Gaerloch Reserve",park,5025,0,0,7.72,-33.899317,151.272221
+"Stirgess Reserve",park,16125,0,0,11.75,-33.767826,151.28729
+"Harbord Park",park,26500,0,0,11.15,-33.771772,151.282851
+"Jacka Park",park,11425,0,0,10.94,-33.775575,151.285118
+"Corella Street Reserve",park,10125,0,0,11.45,-33.771557,151.287794
+"Cooksey Reserve",park,700,0,0,11.36,-33.773222,151.288798
+"Evans Reserve",park,450,0,0,11.1,-33.776738,151.289358
+"Freshwater Beach",beach,23075,0,0,10.77,-33.78168,151.290686
+"Crown Road Reserve",park,2225,0,0,10.35,-33.781651,151.283779
+"Lagoon Park",park,29125,0,0,10.1,-33.78513,151.284413
+"Freshwater Beach Reserve",park,12275,0,0,10.73,-33.781177,151.289307
+"Freshwater View Reserve",park,950,0,0,10.52,-33.783949,151.289518
+"Aitken Reserve",park,14725,0,0,10.19,-33.783867,151.284141
+"Pavilion Reserve",grass,3100,0,0,10.52,-33.78324,151.288709
+"Ivanhoe Park",park,40150,0,0,9.2,-33.795702,151.283423
+"Kangaroo Park",park,16350,0,0,9.44,-33.793301,151.284278
+"Dalley Park",park,5175,0,0,9.03,-33.797245,151.282569
+"Gilbert Park",park,4075,0,0,9.1,-33.79803,151.28442
+"Little Manly Cove",beach,4825,0,0,8.67,-33.806564,151.286652
+"East Esplanade Park",park,6250,0,0,8.98,-33.801529,151.286293
+"West Esplanade Park",park,4300,0,0,8.93,-33.798682,151.2827
+"East Manly Cove Beach",beach,5525,0,0,8.98,-33.801249,151.286097
+"Collins Flat Beach",beach,5200,0,0,8.92,-33.808287,151.291335
+"Quarantine Beach",beach,500,0,0,8.14,-33.815222,151.286602
+"Skinner's Reserve",park,475,0,0,8.76,-33.807893,151.289065
+"Store Beach",beach,3125,0,0,8.53,-33.81213,151.289285
+"Clarke Reserve",park,10525,0,0,6.89,-33.858013,151.284807
+"Biddigal Reserve",park,4075,0,0,7.95,-33.891147,151.282881
+"Ray O'Keefe Reserve",park,2050,0,0,8.08,-33.89297,151.283125
+"Sam Fizman Park",park,1600,0,0,8.13,-33.893246,151.283534
+"Adams Street Reserve (John Fisher Park) and Curl Curl Lagoon",park,60825,0,0,12.21,-33.766657,151.293627
+"Curl Curl Beach",beach,57550,0,0,12.22,-33.76877,151.29687
+"Flora and Ritchie Roberts Reserve",park,80525,0,0,12.26,-33.767472,151.295747
+"Curl Curl off-leash dog area",grass,12900,0,0,12.38,-33.766625,151.296547
+"Shelly Beach",beach,5575,0,0,9.91,-33.800495,151.297985
+"Bower Street Reserve",park,6650,0,0,9.78,-33.802134,151.297661
+"Cabbage Tree Bay Aquatic Reserve",nature_reserve,50,0,0,9.84,-33.800041,151.296659

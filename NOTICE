@@ -1,0 +1,24 @@
+Where in Sydney can you see the midnight fireworks? Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+DATA (data/)
+  Ground: (c) Commonwealth of Australia (Geoscience Australia), 5 m LiDAR Digital Elevation Model, Creative Commons
+  Attribution 4.0.
+  Residents and areas: based on Australian Bureau of Statistics data, 2021 Census Mesh Block Counts and ASGS Edition 3
+  mesh blocks and SA2s, Creative Commons Attribution 4.0.
+  Firing positions: read from Transport for NSW's New Year's Eve 2026 exclusion zone map, (c) State of New South Wales,
+  Creative Commons Attribution 4.0.
+  The places in sight (data/geometry/in_sight.geojson) and the parks (best_spots.geojson, parks_in_sight.csv) are derived
+  from OpenStreetMap, (c) OpenStreetMap contributors, and Microsoft Global ML Building Footprints, and are made
+  available under the Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/). The residents in
+  sight (mesh_blocks_in_sight.csv, sa2_in_sight.*) are worked out from them; credit OpenStreetMap with them.
+  Everything else made here is shared under CC BY 4.0 (LICENSE-DATA). Please credit:
+  "GA (CC BY 4.0); ABS (CC BY 4.0); TfNSW (CC BY 4.0); (c) OpenStreetMap contributors (ODbL); Microsoft (ODbL); Plotlay".
+  Not endorsed by the NSW Government, the City of Sydney or the ABS.
+
+VISUALS (visuals/)
+  Creative Commons Attribution 4.0. Keep this credit with them: "Plotlay (getplotlay.com). Ground: GA, CC BY 4.0.
+  Buildings and base map: (c) OpenStreetMap contributors, ODbL, Protomaps; Microsoft, ODbL. Residents: ABS, CC BY 4.0.
+  Firing positions: TfNSW, CC BY 4.0."
+
+CODE (scripts/)
+  MIT License (LICENSE).
